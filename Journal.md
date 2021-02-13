@@ -5,7 +5,7 @@
 for more details.
 
 I'm not sure if it's production ready yet, so let's proceed slowly until I have
-a better idea how stable we'll be on the current hosting solution.
+a better idea how stable things are on the current hosting solution.
  
 ### Jan 03, 2021
 
