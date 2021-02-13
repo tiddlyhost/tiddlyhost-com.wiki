@@ -9,7 +9,7 @@ a better idea how stable we'll be on the current hosting solution.
  
 ### Jan 03, 2021
 
-(From original README.md)
+(From original [README.md](/simonbaird/tiddlyhost/commit/bc00a30a4f2b8890cd0ff0101ed9ecf2cd56682a))
 
 Rough plan:                                                                                                                                                                                                                    
 * Should be 100% containerized from the start
