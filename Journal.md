@@ -1,6 +1,6 @@
 ### Feb 12, 2021
 
-Letsencrypt is awesome. We're live! See
+[Let's Encrypt](https://letsencrypt.org/) is awesome. We're live! See
 [31e9371](/simonbaird/tiddlyhost/commit/31e9371e7795a4b7bd10cae52e52b340d6fdf933)
 for more details.
 
