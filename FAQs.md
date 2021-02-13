@@ -26,7 +26,7 @@ Not yet, but maybe in future I'll write some docs on how to do it.
 
 Maybe.
 
-### Will Tiddlyspot come back like it was before with saving support?
+### Will Tiddlyspot come back like it was before with upload support?
 
 No.
 
