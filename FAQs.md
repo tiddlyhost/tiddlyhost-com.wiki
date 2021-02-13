@@ -1,3 +1,7 @@
+### When will tiddlyhost.com come out of "development mode"?
+
+Not sure yet. When decide that it's ready and have confidence that it's stable enough. 
+
 ### Where can I report problems?
 
 Create [an issue](/simonbaird/tiddlyhost/issues) in Github.
