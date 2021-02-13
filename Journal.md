@@ -1,9 +1,12 @@
 ### Feb 12, 2021
 
-Letsencrypt is awesome. We're live! I'm not sure if we're production ready yet, so
-let's proceed slowly until I have a better idea how stable we'll be on the current
-hosting solution.
+Letsencrypt is awesome. We're live! See
+[31e9371](/simonbaird/tiddlyhost/commit/31e9371e7795a4b7bd10cae52e52b340d6fdf933)
+for more details.
 
+I'm not sure if we're production ready yet, so let's proceed slowly until I have
+a better idea how stable we'll be on the current hosting solution.
+ 
 ### Jan 03, 2021
 
 (From original README.md)
