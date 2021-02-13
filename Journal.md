@@ -4,7 +4,7 @@
 [31e9371](/simonbaird/tiddlyhost/commit/31e9371e7795a4b7bd10cae52e52b340d6fdf933)
 for more details.
 
-I'm not sure if we're production ready yet, so let's proceed slowly until I have
+I'm not sure if it's production ready yet, so let's proceed slowly until I have
 a better idea how stable we'll be on the current hosting solution.
  
 ### Jan 03, 2021
