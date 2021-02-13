@@ -1,3 +1,3 @@
 Welcome to the tiddlyhost wiki!
 
-* [[Journal]](Journal)
+* [Journal](Journal)
