@@ -1,4 +1,4 @@
-Welcome to the tiddlyhost wiki!
+Welcome to the Tiddlyhost wiki!
 
 * [FAQs](FAQs)
 * [Journal](Journal)
