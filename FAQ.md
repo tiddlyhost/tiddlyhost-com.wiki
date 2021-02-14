@@ -38,4 +38,4 @@ if that's feasible or if anyone will want it.
 
 ### This is cool, can I buy you a coffee?
 
-You can donate coffee money [via Paypal here](https://tiddlyhost.com/donate).
+You can donate coffee money [via Paypal here](https://www.paypal.com/donate?hosted_button_id=CNWG5K4GEZ3GN).
