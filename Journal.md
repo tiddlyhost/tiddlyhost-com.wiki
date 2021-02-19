@@ -1,3 +1,7 @@
+### Feb 18, 2021
+
+According to [the blog post](http://tiddlyspot.blogspot.com/2021/02/announcing-tiddlyhostcom.html), we've gone live.
+
 ### Feb 12, 2021
 
 [Let's Encrypt](https://letsencrypt.org/) is awesome. We're live! See
