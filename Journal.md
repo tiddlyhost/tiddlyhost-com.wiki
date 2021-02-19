@@ -1,6 +1,6 @@
 ### Feb 18, 2021
 
-According to [the blog post](http://tiddlyspot.blogspot.com/2021/02/announcing-tiddlyhostcom.html), we've gone live. The "hub" is somewhat experimental, but I think it has some potential.
+According to [this blog post](http://tiddlyspot.blogspot.com/2021/02/announcing-tiddlyhostcom.html), we've gone live. The "hub" is somewhat experimental, but I think it has some potential.
 
 Recent new features:
 * Site view counters
