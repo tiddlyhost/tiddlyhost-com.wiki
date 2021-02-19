@@ -1,7 +1,3 @@
-### When will tiddlyhost.com come out of "development mode"?
-
-I'm not sure yet. When I decide that it's ready and have confidence that it's stable enough. 
-
 ### Where can I report problems?
 
 Create [an issue](/simonbaird/tiddlyhost/issues) in Github.
@@ -14,13 +10,13 @@ Sure.
 
 Hosting Tiddlyhost costs money. Maintaining and supporting Tiddlyhost takes time and effort. For that reason I'd like to make Tiddlyhost a "freemium" service, with a free option, but also with some paid options. How that works is yet to be determined. For now it is free.
 
-### Can I host my own version of Tiddlyhost?
+### Can I create my own version of Tiddlyhost?
 
 Yes.
 
 ### Can you help me with that?
 
-Not yet, but maybe in future I'll write some docs on how to do it. See also [!23](/simonbaird/tiddlyhost/issues/23).
+Not yet, but maybe in future I'll write some docs on how to do it. See also [#23](/simonbaird/tiddlyhost/issues/23).
 
 ### Will Tiddlyhost support TiddlyWiki Classic?
 
