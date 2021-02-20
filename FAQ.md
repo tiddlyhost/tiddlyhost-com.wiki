@@ -2,6 +2,10 @@
 
 Create [an issue](/simonbaird/tiddlyhost/issues) in Github.
 
+### I signed up but I didn't receive a signup confirmation email
+
+It's possible the signup confirmation email is being classified as spam and either rejected by your email server, or filtered into the spam folder by your email client. FYI the signup confirmation email will be send with a from address of `tiddlyhost@gmail.com`.
+
 ### Can I contribute code or feature suggestions?
 
 Sure.
