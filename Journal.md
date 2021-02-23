@@ -17,6 +17,10 @@ Site related updates:
 Meta:
 * Not sure if I'll continue to maintain this journal here. Perhaps it could move to a TiddlyWiki, along with the FAQ.
 
+Stats:
+* So far we have 74 active users (for some definition of active), and 88 sites.
+* There are currently 41 open issues, and 12 closed.
+
 ### Feb 18, 2021
 
 According to [this blog post](http://tiddlyspot.blogspot.com/2021/02/announcing-tiddlyhostcom.html), we've launched. The "hub" is somewhat experimental, but I think it has some potential.
