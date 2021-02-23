@@ -1,3 +1,22 @@
+### Feb 23, 2021
+
+Hub related updates:
+* Clickable tags. [Example](https://tiddlyhost.com/hub/tag/demo).
+* Clickable usernames. [Example](https://tiddlyhost.com/hub/user/Simon).
+Note: This requires adding a username to your account, which you can do [here](https://tiddlyhost.com/users/edit).
+* Gravatar profile pics
+Note: This is off by default, but you can enable it at [here](https://tiddlyhost.com/users/edit).
+* Searching. [Example](https://tiddlyhost.com/hub?search=test)
+* Sorting, by name or view count. [Example](https://tiddlyhost.com/hub?sort=name).
+
+Site related updates:
+* Renaming sites no longer breaks saving
+* A download button
+* View counts
+
+Meta:
+* Not sure if I'll continue to maintain this journal here. Perhaps it could move to a TiddlyWiki, along with the FAQ.
+
 ### Feb 18, 2021
 
 According to [this blog post](http://tiddlyspot.blogspot.com/2021/02/announcing-tiddlyhostcom.html), we've launched. The "hub" is somewhat experimental, but I think it has some potential.
