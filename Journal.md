@@ -16,6 +16,7 @@ Site related updates:
 
 Meta:
 * Not sure if I'll continue to maintain this journal here. Perhaps it could move to a TiddlyWiki, along with the FAQ.
+* I guess some of the above items aren't all that new since I mentioned them below already.
 
 Stats:
 * So far we have 74 active users (for some definition of active), and 88 sites.
