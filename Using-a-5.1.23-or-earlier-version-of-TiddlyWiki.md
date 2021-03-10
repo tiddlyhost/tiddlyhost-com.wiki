@@ -8,7 +8,9 @@ You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there's some
 ````
     curl -s https://tiddlywiki.com/empty.html -o newsite.html
 ````
-2. Login to Tiddlyhost and create a [new site](https://tiddlyhost.com/sites/new) as per usual. (Optional)
+2. Login to [Tiddlyhost](https://tiddlyhost.com/).
+
+1. Create a [new site](https://tiddlyhost.com/sites/new) as per usual. (Optional)
     * (Skip this step if you want to upload to an already existing Tiddlyhost site.)
 
 1. From your (new or otherwise) site's "Actions" menu, select "Upload".
@@ -29,4 +31,4 @@ You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there's some
 
 ### Explanation
 
-Pull request [#5455](https://github.com/Jermolene/TiddlyWiki5/pull/5455) is the reason steps 6, 7 and 8 aren't required for all newly created sites on Tiddlyhost. That change is in TiddlyWiki 5.1.24 prereleases, but not in 5.1.23, so that's the reason why Tiddlyhost uses a prerelease version currently.
+Pull request [#5455](https://github.com/Jermolene/TiddlyWiki5/pull/5455) is the reason steps 7, 8 and 9 aren't required for all newly created sites on Tiddlyhost. That change is in TiddlyWiki 5.1.24 prereleases, but not in 5.1.23, so that's the reason why Tiddlyhost uses a prerelease version currently.
