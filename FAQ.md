@@ -1,6 +1,10 @@
+### Can I upload my own existing TiddlyWiki file?
+
+Yes. The procedure at [Using a 5.1.23 or earlier version of TiddlyWiki](Using-a-5.1.23-or-earlier-version-of-TiddlyWiki) can be used for uploading an existing TiddlyWiki file to your Tiddlyhost site.
+
 ### Can I use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease?
 
-I'll give it a try and describe the results at [Using5123](Using5123).
+You can. See [Using a 5.1.23 or earlier version of TiddlyWiki](Using-a-5.1.23-or-earlier-version-of-TiddlyWiki) for details.
 
 ### Where can I report problems?
 
