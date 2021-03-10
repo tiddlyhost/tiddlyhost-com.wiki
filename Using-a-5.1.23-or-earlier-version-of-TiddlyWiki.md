@@ -9,9 +9,9 @@ You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there's some
     curl -s https://tiddlywiki.com/empty.html -o newsite.html
 ````
 2. Login to Tiddlyhost and create a [new site](https://tiddlyhost.com/sites/new) as per usual. (Optional)
-    * Skip this step if you want to upload to an already existin Tiddlyhost site.
+    * Skip this step if you want to upload to an already existing Tiddlyhost site.
 
-1. From your site's "Actions" menu, select "Upload".
+1. From your (new or otherwise) site's "Actions" menu, select "Upload".
 
 1. Click, "Choose file..." and find the empty you just downloaded, or the existing 5.1.23 or earlier TiddlyWiki file you want to upload.
 
