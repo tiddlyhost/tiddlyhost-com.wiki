@@ -2,27 +2,29 @@ You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there's some
 
 ### Procedure
 
-1. Download a 5.1.23 empty file (optional).
+1. Download a 5.1.23 empty file. (Optional).
     * (Skip this if you have a existing TiddlyWiki file you want to upload.)
     * Click "Download" at [GettingStarted](https://tiddlywiki.com/#GettingStarted), or use curl, e.g:
 ````
     curl -s https://tiddlywiki.com/empty.html -o newsite.html
 ````
-2. Login to Tiddlyhost and create a [new site](https://tiddlyhost.com/sites/new) as per usual.
+2. Login to Tiddlyhost and create a [new site](https://tiddlyhost.com/sites/new) as per usual. (Optional)
+    * Skip this step if you want to upload to an already existin Tiddlyhost site.
 
-1. From the "Actions" menu, select "Upload".
+1. From your site's "Actions" menu, select "Upload".
 
 1. Click, "Choose file..." and find the empty you just downloaded, or the existing 5.1.23 or earlier TiddlyWiki file you want to upload.
 
 1. Click "Upload" file, and you should be taken back to the sites list.
 
-1. Click on your new site to open it, then click the gear icon to open the $:/ControlPanel tiddler.
+1. Click on the site to open it in a new tab, then click the gear icon to open the $:/ControlPanel tiddler.
 
 1. Click on "Saving", then click on "TiddlySpot Saver".
 
-1. Fill in something in the first two text fields, "Wiki Name" and "Password". It doesn't matter what you put there since the values won't be used, so just type literally anything in those two fields. 'asdf' is a good choice.
+1. Fill in something in the first two text fields, "Wiki Name" and "Password". It doesn't matter what you put there since the values won't be used, so just type literally anything in those two fields.
+    * Actually your browser may give warnings about vulnerable passwords if it's "abc" or something like that, so it's better to type something longer and more password-y in the password field.
 
-1. Click the 'Save changes' icon and confirm it works.
+1. Click the 'Save changes' icon and you should see "Starting to save wiki" the "Saved wiki" notifications.
 
 
 ### Explanation
