@@ -1,3 +1,7 @@
+### Can I use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease?
+
+I'll give it a try and describe the results at [Using5123](Using5123).
+
 ### Where can I report problems?
 
 Create [an issue](/simonbaird/tiddlyhost/issues) in Github.
