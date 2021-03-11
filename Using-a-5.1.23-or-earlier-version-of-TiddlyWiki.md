@@ -1,4 +1,4 @@
-You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there's some extra steps needed.
+You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there are some extra steps needed.
 
 ### Procedure
 
