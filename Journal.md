@@ -4,6 +4,7 @@ What's new:
 * TiddlyWiki Classic support.
 * Support for uploading an existing TiddlyWiki.
 * A [guide on how to upload existing TiddlyWiki](Using-a-5.1.23-or-earlier-version-of-TiddlyWiki), especially if it's 5.1.23 or older.
+* A fix for missing plugin library.
 * Various other tweaks and improvements.
 
 Current focus:
