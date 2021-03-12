@@ -51,3 +51,12 @@ You can donate [via Paypal here](https://www.paypal.com/donate?hosted_button_id=
 ### What if I don't have a PayPal account?
 
 I think you can still donate with a credit card without signing up for a PayPal account.
+
+### Are there any other ways to contribute?
+
+* Delete old sites if you're not using them.
+* Don't add huge meda files to your site. Just because you can doesn't mean you should.
+* Report problems.
+* Follow the [Tiddlyspot Blog](https://tiddlyspot.blogspot.com/)
+* Follow [Tiddlyspot on Twitter](https://twitter.com/tiddlyspot)
+* Join the [TiddlyWiki Google Group/Mailing List](https://groups.google.com/g/tiddlywiki) and participate in Tiddlyhost related discussions there.
