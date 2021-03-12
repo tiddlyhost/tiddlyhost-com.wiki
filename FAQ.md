@@ -8,7 +8,7 @@ You can. See [Using a 5.1.23 or earlier version of TiddlyWiki](Using-a-5.1.23-or
 
 ### Where can I report problems?
 
-Create [an issue](/simonbaird/tiddlyhost/issues) in Github.
+Create [an issue](/simonbaird/tiddlyhost/issues) in Github or [send an email](mailto:tiddlyhost@gmail.com).
 
 ### I signed up but I didn't receive a signup confirmation email
 
