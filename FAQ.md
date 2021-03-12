@@ -52,10 +52,10 @@ You can donate [via Paypal here](https://www.paypal.com/donate?hosted_button_id=
 
 I think you can still donate with a credit card without signing up for a PayPal account.
 
-### Are there any other ways to contribute?
+### Are there any other ways to help or show support?
 
 * Delete old sites if you're not using them.
-* Don't add huge meda files to your site. Just because you can doesn't mean you should.
+* Don't add embed large meda files in your site. TiddlyHost will struggle with very large TiddlyWiki files.
 * Report bugs or suggest ideas. (See above for how to do it.)
 * Review the [issue list](/simonbaird/tiddlyhost/issues) and contribute to discussions there.
 * Follow the [Tiddlyspot Blog](https://tiddlyspot.blogspot.com/).
