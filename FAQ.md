@@ -20,9 +20,13 @@ If you have spam filtering problems you really can't avoid, [email me](mailto:ti
 
 Sure.
 
-### Will Tiddlyhost be free?
+### Is Tiddlyhost free?
 
-Hosting Tiddlyhost costs money. Maintaining and supporting Tiddlyhost takes time and effort. For that reason I'd like to make Tiddlyhost a "freemium" service, with a free option, but also with some paid options. How that works is yet to be determined. For now it is free.
+For now, yes.
+
+### Will it always be free?
+
+Hosting Tiddlyhost costs money. Maintaining and supporting Tiddlyhost takes time and effort. For that reason I'd like to make Tiddlyhost a "freemium" service, with a free option, but also with some paid options. How that works is yet to be determined.
 
 ### Can I create my own version of Tiddlyhost?
 
