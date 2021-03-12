@@ -44,12 +44,6 @@ Not yet, but maybe in future I'll write some docs on how to do it. See also [#23
 
 ~~No~~ Maybe.
 
-### What will happen to Tiddlyspot?
-
-I'm not sure yet. I'm like the idea of being able to migrate a Tiddlyspot site
-so it's served by Tiddlyhost with the original site url, but I'm not sure
-if that's feasible or if anyone will want it.
-
 ### This is cool, can I buy you a coffee/help out with hosting bills/show my support?
 
 You can donate [via Paypal here](https://www.paypal.com/donate?hosted_button_id=CNWG5K4GEZ3GN).
