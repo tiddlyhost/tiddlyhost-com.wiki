@@ -56,7 +56,8 @@ I think you can still donate with a credit card without signing up for a PayPal 
 
 * Delete old sites if you're not using them.
 * Don't add huge meda files to your site. Just because you can doesn't mean you should.
-* Report problems.
-* Follow the [Tiddlyspot Blog](https://tiddlyspot.blogspot.com/)
-* Follow [Tiddlyspot on Twitter](https://twitter.com/tiddlyspot)
+* Report bugs or suggest ideas. (See above for how to do it.)
+* Review the [issue list](/simonbaird/tiddlyhost/issues) and contribute to discussions there.
+* Follow the [Tiddlyspot Blog](https://tiddlyspot.blogspot.com/).
+* Follow [Tiddlyspot on Twitter](https://twitter.com/tiddlyspot).
 * Join the [TiddlyWiki Google Group/Mailing List](https://groups.google.com/g/tiddlywiki) and participate in Tiddlyhost related discussions there.
