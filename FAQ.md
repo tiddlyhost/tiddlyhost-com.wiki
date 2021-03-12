@@ -32,11 +32,11 @@ Not yet, but maybe in future I'll write some docs on how to do it. See also [#23
 
 ### Will Tiddlyhost support TiddlyWiki Classic?
 
-Maybe.
+~~Maybe.~~ Mostly.
 
 ### Will Tiddlyspot come back like it was before with 'save to web' support?
 
-No.
+~~No.~~ Maybe.
 
 ### What will happen to Tiddlyspot?
 
