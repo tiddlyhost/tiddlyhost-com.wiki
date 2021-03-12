@@ -36,7 +36,7 @@ Yes.
 
 Not yet, but maybe in future I'll write some docs on how to do it. See also [#23](/simonbaird/tiddlyhost/issues/23).
 
-### Does Tiddlyhost support TiddlyWiki Classic?
+### ~~Will~~ Does Tiddlyhost support TiddlyWiki Classic?
 
 ~~Maybe~~ Mostly.
 
