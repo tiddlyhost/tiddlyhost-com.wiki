@@ -32,13 +32,13 @@ Yes.
 
 Not yet, but maybe in future I'll write some docs on how to do it. See also [#23](/simonbaird/tiddlyhost/issues/23).
 
-### Will Tiddlyhost support TiddlyWiki Classic?
+### Does Tiddlyhost support TiddlyWiki Classic?
 
-~~Maybe.~~ Mostly.
+~~Maybe~~ Mostly.
 
 ### Will Tiddlyspot come back like it was before with 'save to web' support?
 
-~~No.~~ Maybe.
+~~No~~ Maybe.
 
 ### What will happen to Tiddlyspot?
 
@@ -46,6 +46,10 @@ I'm not sure yet. I'm like the idea of being able to migrate a Tiddlyspot site
 so it's served by Tiddlyhost with the original site url, but I'm not sure
 if that's feasible or if anyone will want it.
 
-### This is cool, can I buy you a coffee?
+### This is cool, can I buy you a coffee/help out with hosting bills/show my support?
 
-You can donate coffee money [via Paypal here](https://www.paypal.com/donate?hosted_button_id=CNWG5K4GEZ3GN).
+You can donate [via Paypal here](https://www.paypal.com/donate?hosted_button_id=CNWG5K4GEZ3GN).
+
+### What if I don't have a PayPal account?
+
+I think you can still donate with a credit card without signing up for a PayPal account.
