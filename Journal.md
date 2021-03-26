@@ -6,7 +6,9 @@ Tiddlyspot "save to web" is back!
 
 How is that possible?!
 
-Tiddlyhost has taken over the tiddlyspot.com domain name and now serves all the old Tiddlyspot sites, with "save to web" support just like the old days. If you know the password you don't have to have an account on Tiddlyhost to save a Tiddlyspot site, but if you do have a Tiddlyhost account you can claim ownership of the old site, which let's you see it in your sites list, and (in future) will let you do things like change the password, make it searchable in the Tiddlyhost hub, and maybe some other things I haven't thought of yet.
+Tiddlyhost has taken over the tiddlyspot.com domain name and now serves all the old Tiddlyspot sites, with "save to web" support just like the old days.
+
+If you know the password you don't have to have an account on Tiddlyhost to save a Tiddlyspot site, but if you do have a Tiddlyhost account you can claim ownership of the old site, which let's you see it in your sites list, and (in future) will let you do things like change the password, make it searchable in the Tiddlyhost hub, and maybe some other things I haven't thought of yet.
 
 [Let me know](https://github.com/simonbaird/tiddlyhost/wiki/FAQ#where-can-i-report-problems) if you find problems.
 
