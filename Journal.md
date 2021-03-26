@@ -2,8 +2,6 @@
 
 Tiddlyspot "save to web" is back!
 
-(I don't think anyone has realized it yet.)
-
 _How is it possible?!_
 
 Tiddlyhost has taken over the tiddlyspot.com domain name and now serves all the old Tiddlyspot sites, with "save to web" support just like the old days. Try it and [let me know](https://github.com/simonbaird/tiddlyhost/wiki/FAQ#where-can-i-report-problems) if you have problems.
