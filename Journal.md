@@ -10,7 +10,7 @@ Tiddlyspot saving is user/password based and doesn't require a Tiddlyhost accoun
 
 _But really, how?_
 
-[Code here](https://github.com/simonbaird/tiddlyhost/pull/100).
+[Like this](https://github.com/simonbaird/tiddlyhost/pull/100).
 
 ### Mar 10, 2021
 
