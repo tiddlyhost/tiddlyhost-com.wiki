@@ -8,6 +8,10 @@ Tiddlyhost has taken over the tiddlyspot.com domain name and now serves all the 
 
 Tiddlyspot saving is user/password based and doesn't require a Tiddlyhost account or a login, but if you do have a Tiddlyhost account you can claim ownership of a Tiddlyspot site. This lets you see it in your sites list, and (in future) will let you do things like change the password, and maybe some other stuff I won't mention just yet.
 
+_But really, how?!_
+
+[Cod here](https://github.com/simonbaird/tiddlyhost/pull/100).
+
 ### Mar 10, 2021
 
 What's new:
