@@ -2,7 +2,7 @@ You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there are so
 
 ### Procedure
 
-1. Download a 5.1.23 empty file. (Optional).
+1. (Optional). Download a 5.1.23 empty file..
     * (Skip this if you have a existing TiddlyWiki file you want to upload.)
     * Click "Download" at [GettingStarted](https://tiddlywiki.com/#GettingStarted), or use curl, e.g:
 ````
@@ -10,7 +10,7 @@ You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there are so
 ````
 2. Login to [Tiddlyhost](https://tiddlyhost.com/).
 
-1. Create a [new site](https://tiddlyhost.com/sites/new) as per usual. (Optional)
+1. (Optional). Create a [new site](https://tiddlyhost.com/sites/new) as per usual.
     * (Skip this step if you want to upload to an already existing Tiddlyhost site.)
 
 1. From your (new or otherwise) site's "Actions" menu, select "Upload".
@@ -19,14 +19,15 @@ You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there are so
 
 1. Click "Upload" file, and you should be taken back to the sites list.
 
-1. Click on the site to open it in a new tab, then click the gear icon to open the $:/ControlPanel tiddler.
+1. Click on the site to open it in a new tab, then click the gear icon to open the `$:/ControlPanel` tiddler.
 
-1. Click on "Saving", then click on "TiddlySpot Saver".
+1. Click the "Saving" tab, then click on the "TiddlySpot Saver" tab.
 
 1. Fill in something in the first two text fields, "Wiki Name" and "Password". It doesn't matter what you put there since the values won't be used, so just type literally anything in those two fields.
-    * Actually your browser may give warnings about vulnerable passwords if it's "abc" or something like that, so it's better to type something longer and more password-y in the password field.
 
-1. Click the 'Save changes' icon and you should see "Starting to save wiki" the "Saved wiki" notifications.
+    <sup>Actually your browser may give warnings about vulnerable passwords if it's "abc" or something like that, so it's better to type something longer and more password-y in the password field.</sup>
+
+1. Click the 'Save changes' icon and you should see the usual "Starting to save wiki" and the "Saved wiki" notifications.
 
 
 ### Explanation
