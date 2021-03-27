@@ -1,6 +1,8 @@
 You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there are some extra steps needed.
 
-### Procedure
+### Upload TiddlyWiki file
+
+(This is just the usual way to upload to your site.)
 
 1. (Optional). Download a 5.1.23 empty file..
     * (Skip this if you have a existing TiddlyWiki file you want to upload.)
@@ -18,6 +20,10 @@ You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there are so
 1. Click, "Choose file..." and find the empty you just downloaded, or the existing 5.1.23 or earlier TiddlyWiki file you want to upload.
 
 1. Click "Upload" file, and you should be taken back to the sites list.
+
+### Configuration changes to support 5.1.23 TiddlyWikis
+
+(This is what you need to do to get Tiddlyhost saves working for 5.1.23 and earlier TiddlyWikis.)
 
 1. Click on the site to open it in a new tab, then click the gear icon to open the `$:/ControlPanel` tiddler.
 
