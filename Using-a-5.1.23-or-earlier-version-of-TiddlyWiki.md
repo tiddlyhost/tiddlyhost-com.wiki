@@ -25,7 +25,7 @@ You can use TiddlyWiki 5.1.23 instead of the 5.1.24 prerelease, but there are so
 
 1. Fill in something in the first two text fields, "Wiki Name" and "Password". It doesn't matter what you put there since the values won't be used, so just type literally anything in those two fields.
 
-    <sup>Actually your browser may give warnings about vulnerable passwords if it's "abc" or something like that, so it's better to type something longer and more password-y in the password field.</sup>
+    <sup>Your browser may give warnings about vulnerable passwords if you use something like "abc" in the password field, so it's better to type something longer and more password-y there.</sup>
 
 1. Click the 'Save changes' icon and you should see the usual "Starting to save wiki" and the "Saved wiki" notifications.
 
