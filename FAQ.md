@@ -59,7 +59,7 @@ I think you can still donate with a credit card without signing up for a PayPal 
 ### Are there any other ways to help or show support?
 
 * Delete old sites if you're not using them.
-* Don't add embed large media files in your site. TiddlyHost will struggle with very large TiddlyWiki files.
+* Don't embed large media files in your site. TiddlyHost will struggle with very large TiddlyWiki files.
 * Report bugs or suggest ideas. (See above for how to do it.)
 * Review the [issue list](/simonbaird/tiddlyhost/issues) and contribute to discussions there.
 * Follow the [Tiddlyspot Blog](https://tiddlyspot.blogspot.com/).
