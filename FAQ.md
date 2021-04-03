@@ -46,7 +46,7 @@ Not yet, but maybe in future I'll write some docs on how to do it. See also [#23
 
 ### Will Tiddlyspot come back like it was before with 'save to web' support?
 
-~~No~~ Maybe.
+~~No~~ ~~Maybe~~ Yes. See [details here](https://tiddlyspot.blogspot.com/2021/03/tiddlyspot-save-to-web-is-back.html).
 
 ### This is cool, can I buy you a coffee/help out with hosting bills/show my support?
 
@@ -59,7 +59,7 @@ I think you can still donate with a credit card without signing up for a PayPal 
 ### Are there any other ways to help or show support?
 
 * Delete old sites if you're not using them.
-* Don't add embed large meda files in your site. TiddlyHost will struggle with very large TiddlyWiki files.
+* Don't add embed large media files in your site. TiddlyHost will struggle with very large TiddlyWiki files.
 * Report bugs or suggest ideas. (See above for how to do it.)
 * Review the [issue list](/simonbaird/tiddlyhost/issues) and contribute to discussions there.
 * Follow the [Tiddlyspot Blog](https://tiddlyspot.blogspot.com/).
