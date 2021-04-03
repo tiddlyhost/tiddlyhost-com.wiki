@@ -20,6 +20,10 @@ If you have spam filtering problems you really can't avoid, [email me](mailto:ti
 
 Sure.
 
+### Will you stop rewriting the history and doing force pushes?
+
+Yeah, sorry about that. I'll aim to stop force pushing to 'main', (but I'll continue to rewrite 'unstable' branch if I feel the need). 
+
 ### Is Tiddlyhost free?
 
 For now, yes.
