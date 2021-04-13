@@ -63,5 +63,5 @@ I think you can still donate with a credit card without signing up for a PayPal 
 * Report bugs or suggest ideas. (See above for how to do it.)
 * Review the [issue list](/simonbaird/tiddlyhost/issues) and contribute to discussions there.
 * Follow the [Tiddlyspot Blog](https://tiddlyspot.blogspot.com/).
-* Follow [Tiddlyspot on Twitter](https://twitter.com/tiddlyspot).
+* Follow [Tiddlyhost on Twitter](https://twitter.com/tiddlyhost).
 * Join the [TiddlyWiki Google Group/Mailing List](https://groups.google.com/g/tiddlywiki) and participate in Tiddlyhost related discussions there.
