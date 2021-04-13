@@ -14,11 +14,11 @@ Create [an issue](/simonbaird/tiddlyhost/issues) in Github or [send an email](ma
 
 It's possible the signup confirmation email is being classified as spam and either rejected by your email server, or filtered into the spam folder by your email client. FYI the signup confirmation email will be send with a from address of `tiddlyhost@gmail.com`.
 
+If you have spam filtering problems you really can't avoid, [email me](mailto:tiddlyhost@gmail.com) and I'll see what I can do to get you your confirmation code.
+
 ### Why can't I permanently set the autosave option?
 
 See the [explanation here](/simonbaird/tiddlyhost/issues/133).
-
-If you have spam filtering problems you really can't avoid, [email me](mailto:tiddlyhost@gmail.com) and I'll see what I can do to get you your confirmation code.
 
 ### Can I contribute code or feature suggestions?
 
