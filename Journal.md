@@ -5,8 +5,8 @@
 * Tags and description for your claimed Tiddlyspot sites
 * Tiddlyspot sites in the Hub
 * New URLs for using tiddler data externally, in particular:
-    * https://<sitename>.tiddlyhost.com/tiddlers.json
-    * https://<sitename>.tiddlyhost.com/text/<tiddlername>.tid
+    * https://&lt;sitename&gt;.tiddlyhost.com/tiddlers.json
+    * https://&lt;sitename&gt;.tiddlyhost.com/text/&lt;tiddlername&gt;.tid
 * CORS headers for those URLs so data can be fetched cross-domain
 * A brand new [About page](https://tiddlyhost.com/about)
 * A new user menu incorporating the logout button
