@@ -64,9 +64,9 @@ Hub related updates:
 * Clickable usernames. [Example](https://tiddlyhost.com/hub/user/Simon).
 Note: This requires adding a username to your account, which you can do [here](https://tiddlyhost.com/users/edit).
 * Gravatar profile pics
-Note: This is off by default, but you can enable it at [here](https://tiddlyhost.com/users/edit).
-* Searching. [Example](https://tiddlyhost.com/hub?search=test)
-* Sorting, by name or view count. [Example](https://tiddlyhost.com/hub?sort=name).
+Note: This is off by default, but you can enable it [here](https://tiddlyhost.com/users/edit).
+* Searching. [Example](https://tiddlyhost.com/hub?q=test).
+* Sorting, by name or view count. [Example](https://tiddlyhost.com/hub?s=n).
 
 Site related updates:
 * Renaming sites no longer breaks saving
