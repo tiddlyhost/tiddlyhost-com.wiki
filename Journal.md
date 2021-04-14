@@ -11,7 +11,7 @@
 * CORS headers for those URLs so data can be fetched cross-domain
 * A brand new [About page](https://tiddlyhost.com/about)
 * A new user menu incorporating the logout button
-* Sort hub sites by recently updated
+* Sort hub sites by [recently updated](https://tiddlyhost.com/hub?s=u)
 * Remember sort option when clicking users and tags in the hub
 * Some improvements to the site settings edit form
 * Plus a bunch of behind the scenes improvements that I won't list in detail
