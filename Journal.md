@@ -23,7 +23,7 @@ We now have roughly:
 * 5000 Tiddlyspot sites
 * 250 [MAUs](https://en.wikipedia.org/wiki/Active_users)
 * 65 WAUs
-* 68 open issues and 60 closed
+* 68 [open issues](https://github.com/simonbaird/tiddlyhost/issues) and [60 closed](https://github.com/simonbaird/tiddlyhost/issues?q=is%3Aissue+is%3Aclosed)
 
 
 #### Current focus
