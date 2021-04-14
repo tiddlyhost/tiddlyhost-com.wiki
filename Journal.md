@@ -14,7 +14,6 @@
 * Sort hub sites by [recently updated](https://tiddlyhost.com/hub?s=u)
 * Remember sort option when clicking users and tags in the hub
 * Some improvements to the site settings edit form
-* Plus a bunch of behind the scenes improvements that I won't list in detail
 
 #### Some stats
 
@@ -53,7 +52,6 @@ What's new:
 * Support for uploading an existing TiddlyWiki.
 * A [guide on how to upload existing TiddlyWiki](Using-a-5.1.23-or-earlier-version-of-TiddlyWiki), especially if it's 5.1.23 or older.
 * A fix for missing plugin library.
-* Various other tweaks and improvements.
 
 Current focus:
 * How do I create a plugin? (A lot has changed since the old days. I have some learning to do.)
