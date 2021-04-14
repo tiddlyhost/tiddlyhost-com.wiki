@@ -1,3 +1,33 @@
+### Apr 14, 2021
+
+#### What's new
+
+* Tags and description for your claimed Tiddlyspot sites
+* Tiddlyspot sites in the Hub
+* New URLs for using tiddler data externally, in particular:
+    * https://<sitename>.tiddlyhost.com/tiddlers.json
+    * https://<sitename>.tiddlyhost.com/text/<tiddlername>.tid
+* CORS headers for those URLs so data can be fetched cross-domain
+* A brand new [About page](https://tiddlyhost.com/about)
+* A new user menu incorporating the logout button
+* Sort hub sites by recently updated
+* Remember sort option when clicking users and tags in the hub
+* Some improvements to the site settings edit form
+* Plus a bunch of behind the scenes improvements that I won't list in detail
+
+#### Some stats
+
+We now have roughly:
+* 500 sites
+* 5000 Tiddlyspot sites
+* 250 [MAUs](https://en.wikipedia.org/wiki/Active_users)
+* 65 WAUs
+
+#### Current focus
+
+Let's see... Probably [#87](https://github.com/simonbaird/tiddlyhost/issues/87) and [#3](https://github.com/simonbaird/tiddlyhost/issues/3).
+
+
 ### Mar 26, 2021
 
 Tiddlyspot "save to web" is back!
