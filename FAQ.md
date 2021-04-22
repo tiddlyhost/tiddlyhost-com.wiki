@@ -26,7 +26,7 @@ Sure.
 
 ### Will you stop rewriting the history and doing force pushes?
 
-Yeah, sorry about that. I'll aim to stop force pushing to 'main', (but I'll continue to rewrite 'unstable' branch if I feel the need). 
+Yeah, sorry about that. I'll aim to stop force pushing to 'main', (but I may force push to the 'devel' branch if I feel the need).
 
 ### Is Tiddlyhost free?
 
@@ -42,23 +42,29 @@ Yes.
 
 ### Can you help me with that?
 
-Not yet, but maybe in future I'll write some docs on how to do it. See also [#23](/simonbaird/tiddlyhost/issues/23).
+I'll do my best to answer questions, but you're going to need to have some experience with building and deploying web applications. My intention is to write some docs on how to do it, but it won't be soon. See also [#23](/simonbaird/tiddlyhost/issues/23).
+
+If you just want to run Tiddlyhost on your local workstation, then following the steps in the README.md should get you there.
 
 ### ~~Will~~ Does Tiddlyhost support TiddlyWiki Classic?
 
-~~Maybe~~ Mostly.
+~~Maybe~~ ~~Mostly~~. Yes, though the older "storeArea" format won't work. See also [#83](/simonbaird/tiddlyhost/issues/83).
 
 ### Will Tiddlyspot come back like it was before with 'save to web' support?
 
 ~~No~~ ~~Maybe~~ Yes. See [details here](https://tiddlyspot.blogspot.com/2021/03/tiddlyspot-save-to-web-is-back.html).
 
+### What about the jsMath plugin for Tiddlyspot sites?
+
+It's works now also.
+
 ### This is cool, can I buy you a coffee/help out with hosting bills/show my support?
 
-You can donate [via Paypal here](https://www.paypal.com/donate?hosted_button_id=CNWG5K4GEZ3GN).
+You can donate via Paypal or sponsor via Github Sponsors. See the details [here](https://tiddlyhost.com/donate).
 
-### What if I don't have a PayPal account?
+### What if I don't have a PayPal account or a Github Sponsor account?
 
-I think you can still donate with a credit card without signing up for a PayPal account.
+I think you can still donate with a credit card without signing up for a PayPal account. I'm not sure about Github.
 
 ### Are there any other ways to help or show support?
 
@@ -69,3 +75,4 @@ I think you can still donate with a credit card without signing up for a PayPal 
 * Follow the [Tiddlyspot Blog](https://tiddlyspot.blogspot.com/).
 * Follow [Tiddlyhost on Twitter](https://twitter.com/tiddlyhost).
 * Join the [TiddlyWiki Google Group/Mailing List](https://groups.google.com/g/tiddlywiki) and participate in Tiddlyhost related discussions there.
+* Tell your friends about Tiddlyhost.
