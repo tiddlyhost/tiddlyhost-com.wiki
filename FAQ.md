@@ -20,6 +20,10 @@ If you have spam filtering problems you really can't avoid, [email me](mailto:ti
 
 See the [explanation here](/simonbaird/tiddlyhost/issues/133).
 
+### How should the "TiddlySpot Saver" be configured for Tiddlyhost and for Tiddlyspot
+
+See [TiddlySpot Saver configuration](TiddlySpot-Saver-configuration-for-Tiddlyhost-and-Tiddlyspot).
+
 ### Can I contribute code or feature suggestions?
 
 Sure.
