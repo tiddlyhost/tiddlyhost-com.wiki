@@ -9,4 +9,6 @@ For Tiddlyspot the important fields are "Wiki Name" and the "Password". The corr
 | Wiki Name | _**sitename**_ | (ignored) | Ignored but must have a value |
 | Password  | _**site upload password**_ | (ignored) | Ignored but must have a value |
 | Server URL | Leave it blank | **https://*sitename*.tiddlyhost.com** | **https://*sitename*.tiddlyhost.com** |
-| Upload Filename<br>Upload Directory<br>Backup Directory | (ignored) | (ignored) | (ignored) |
+| Upload Filename | (ignored) | (ignored) | (ignored) |
+| Upload Directory | (ignored) | (ignored) | (ignored) |
+| Backup Directory | (ignored) | (ignored) | (ignored) |
