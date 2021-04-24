@@ -1,0 +1,12 @@
+You can find the TiddlySpot Saver control panel under the "Savers" tab in the main Control Panel. (To see what it looks like, [click here](https://tiddlywiki.com/#%24%3A%2Fcore%2Fui%2FControlPanel%2FSaving%2FTiddlySpot).)
+
+For Tiddlyhost, the "Server URL" is the important field, but generally Tiddlyhost will automatically set it to the correct value. Note that for TiddlyWiki versions older that TW 5.1.24, you need to enter a value in both the "Wiki Name" and "Password fields", even though they are ignored, otherwise the save button won't work correctly. ([This page](https://github.com/simonbaird/tiddlyhost/wiki/Using-a-5.1.23-or-earlier-version-of-TiddlyWiki) has some more explanation about it.)
+
+For Tiddlyspot, the important fields are "Wiki Name" and the "Password". The correct server URL will be used automatically if you leave the "Server URL" field blank.
+
+| Control Panel Field | For Tiddlyspot | For Tiddlyhost (TW 5.1.24) | For Tiddlyhost (TW 5.1.23 and older) |
+|-------|------------|--------------------------|--------------------------|
+| Wiki Name | _**sitename**_ | (ignored) | Ignored but must have a value |
+| Password  | _**site upload password**_ | (ignored) | Ignored but must have a value |
+| Server URL | Leave it blank | **https://*sitename*.tiddlyhost.com** | **https://*sitename*.tiddlyhost.com** |
+| Upload Filename<br>Upload Directory<br>Backup Directory | (ignored) | (ignored) | (ignored) |
