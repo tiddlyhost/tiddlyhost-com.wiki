@@ -1,3 +1,15 @@
+### Apr 24, 2021
+
+#### What's new
+
+* Tiddlyhost is now officially listed as a saving option [on TiddlyWiki.com](https://tiddlywiki.com/#Saving%20on%20TiddlyHost)!
+* Some [new docs](TiddlySpot-Saver-configuration-for-Tiddlyhost-and-Tiddlyspot) which explain how the "TiddlySpot Saver" configuration works look for Tiddlyhost and Tiddlyspot.
+* The TW Classic jsMath plugin is fixed for old Tiddlyspot sites that used it.
+* Under-the-hood stuff:
+    * The nginx web front end now serves rails static assets directly.
+    * Sites are now stored (zlib) compressed.
+    * Some caching with memcached.
+
 ### Apr 14, 2021
 
 #### What's new
