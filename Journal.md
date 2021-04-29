@@ -62,8 +62,8 @@ See [this PR](https://github.com/simonbaird/tiddlyhost/pull/100) if you really w
 What's new:
 * TiddlyWiki Classic support.
 * Support for uploading an existing TiddlyWiki.
-* A [guide on how to upload existing TiddlyWiki](Using-a-5.1.23-or-earlier-version-of-TiddlyWiki), especially if it's 5.1.23 or older.
-* A fix for missing plugin library.
+* A [guide on how to upload an existing TiddlyWiki](Using-a-5.1.23-or-earlier-version-of-TiddlyWiki), especially if it's 5.1.23 or older.
+* A fix/workaround for accessing the 5.1.23 plugin library.
 
 Current focus:
 * How do I create a plugin? (A lot has changed since the old days. I have some learning to do.)
