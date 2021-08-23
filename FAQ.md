@@ -62,6 +62,10 @@ If you just want to run Tiddlyhost on your local workstation, then following the
 
 It's works now also.
 
+### Can I write a script to regularly backup my site?
+
+You can. See [here](https://github.com/simonbaird/tiddlyhost/blob/main/examples/thost-downloader) for an example.
+
 ### This is cool, can I buy you a coffee/help out with hosting bills/show my support?
 
 You can donate via Paypal or sponsor via Github Sponsors. See the details [here](https://tiddlyhost.com/donate).
