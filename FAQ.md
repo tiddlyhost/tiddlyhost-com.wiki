@@ -8,7 +8,7 @@ However, if the TiddlyWiki version is older than 5.2.0 there are some extra step
 
 You can. See [Using a 5.1.23 or earlier version of TiddlyWiki](Using-a-5.1.23-or-earlier-version-of-TiddlyWiki) for details.
 
-### How can I upgrade my existing site to TiddlyWiki 5.2.0?
+### How can I upgrade my site to a newer version of TiddlyWiki?
 
 * Download your site via the "Actions" menu at [Tiddlyhost](https://tiddlyhost.com/).
 * Follow the instructions at https://tiddlywiki.com/upgrade.html to upgrade.
