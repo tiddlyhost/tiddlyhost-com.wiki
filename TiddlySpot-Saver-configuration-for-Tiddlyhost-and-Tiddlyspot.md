@@ -4,11 +4,11 @@ For Tiddlyhost, the "Server URL" is the important field, but Tiddlyhost generall
 
 For Tiddlyspot the important fields are "Wiki Name" and the "Password". The correct server URL will be used automatically if you leave the "Server URL" field blank.
 
-| Control Panel Field | For Tiddlyspot | For Tiddlyhost<br>(TW 5.2.0 and newer) | For Tiddlyhost<br>(TW 5.1.23 and older) |
+| Control Panel Field | For Tiddlyhost<br>(TW 5.2.0 and newer) | For Tiddlyhost<br>(TW 5.1.23 and older) | For Tiddlyspot | 
 |-------|------------|--------------------------|--------------------------|
-| Wiki Name | _**sitename**_ | (ignored) | Ignored but must have a value |
-| Password  | _**site upload password**_ | (ignored) | Ignored but must have a value |
-| Server URL | Leave it blank | **https://*sitename*.tiddlyhost.com** | **https://*sitename*.tiddlyhost.com** |
+| Wiki Name | (ignored) | Ignored but must have a value | _**sitename**_ |
+| Password  | (ignored) | Ignored but must have a value | _**site upload password**_ |
+| Server URL | **https://*sitename*.tiddlyhost.com** | **https://*sitename*.tiddlyhost.com** | Leave it blank |
 | Upload Filename | (ignored) | (ignored) | (ignored) |
 | Upload Directory | (ignored) | (ignored) | (ignored) |
 | Backup Directory | (ignored) | (ignored) | (ignored) |
