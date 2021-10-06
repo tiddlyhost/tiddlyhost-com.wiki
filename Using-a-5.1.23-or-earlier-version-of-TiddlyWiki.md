@@ -6,8 +6,7 @@ You can use TiddlyWiki 5.1.23 or older instead of the default (currently 5.2.0),
 
 1. Login to [Tiddlyhost](https://tiddlyhost.com/).
 
-1. (Optional). Create a [new site](https://tiddlyhost.com/sites/new) as per usual.
-    * (Skip this step if you want to upload to an already existing Tiddlyhost site.)
+1. (Optional). Create a [new site](https://tiddlyhost.com/sites/new) as per usual. Skip this step if you want to upload to an already existing Tiddlyhost site.
 
 1. From your site's "Actions" menu, select "Upload".
 
