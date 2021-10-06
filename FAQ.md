@@ -10,10 +10,10 @@ You can. See [Using a 5.1.23 or earlier version of TiddlyWiki](Using-a-5.1.23-or
 
 ### How can I upgrade my existing site to TiddlyWiki 5.2.0?
 
-* Download your site via the "Actions" menu at https://tiddlyhost.com/
+* Download your site via the "Actions" menu at [Tiddlyhost](https://tiddlyhost.com/)
 * Follow the instructions at https://tiddlywiki.com/upgrade.html to upgrade
 * Confirm the new upgraded html file works okay by opening it in your browser
-* Upload the new file to your site via the "Actions" menu at https://tiddlyhost.com/
+* Upload the new file to your site via the "Actions" menu at [Tiddlyhost](https://tiddlyhost.com/)
 
 ### Where can I report problems?
 
