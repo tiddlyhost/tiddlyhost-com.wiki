@@ -2,7 +2,7 @@
 
 #### What's new
 
-* You can now change the site password for your legacy Tiddlyspot sites.
+* You can now change the site password for your claimed legacy Tiddlyspot sites.
 * We're now using the newly released TiddlyWiki 5.2.0 for new sites, (which I'm happy about since up until now we were using an unstable prerelease build of TiddlyWiki).
 * Some miscellaneous hub improvements.
 
