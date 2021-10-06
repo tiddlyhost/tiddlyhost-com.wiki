@@ -4,20 +4,14 @@ You can use TiddlyWiki 5.1.23 or older instead of the default (currently 5.2.0),
 
 (This is just the usual way to upload to your site.)
 
-1. (Optional). Download a 5.1.23 empty file..
-    * (Skip this if you have a existing TiddlyWiki file you want to upload.)
-    * Click "Download" at [GettingStarted](https://tiddlywiki.com/#GettingStarted), or use curl, e.g:
-````
-    curl -s https://tiddlywiki.com/empty.html -o newsite.html
-````
-2. Login to [Tiddlyhost](https://tiddlyhost.com/).
+1. Login to [Tiddlyhost](https://tiddlyhost.com/).
 
 1. (Optional). Create a [new site](https://tiddlyhost.com/sites/new) as per usual.
     * (Skip this step if you want to upload to an already existing Tiddlyhost site.)
 
 1. From your (new or otherwise) site's "Actions" menu, select "Upload".
 
-1. Click, "Choose file..." and find the empty you just downloaded, or the existing 5.1.23 or earlier TiddlyWiki file you want to upload.
+1. Click, "Choose file..." and find the existing 5.1.23 or earlier TiddlyWiki file you want to upload.
 
 1. Click "Upload" file, and you should be taken back to the sites list.
 
@@ -38,4 +32,4 @@ You can use TiddlyWiki 5.1.23 or older instead of the default (currently 5.2.0),
 
 ### Explanation
 
-Pull request [#5455](https://github.com/Jermolene/TiddlyWiki5/pull/5455) is the reason steps 7, 8 and 9 aren't required for all newly created sites on Tiddlyhost. That change is in TiddlyWiki 5.2.0 and higher, but not in 5.1.23 and older.
+Pull request [#5455](https://github.com/Jermolene/TiddlyWiki5/pull/5455) is the reason the configuration steps aren't required for all newly created sites on Tiddlyhost. That change is included TiddlyWiki 5.2.0 and higher, but not included in 5.1.23 and older.
