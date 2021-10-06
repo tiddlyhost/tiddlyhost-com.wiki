@@ -38,4 +38,4 @@ You can use TiddlyWiki 5.1.23 or older instead of the default (currently 5.2.0),
 
 ### Explanation
 
-Pull request [#5455](https://github.com/Jermolene/TiddlyWiki5/pull/5455) is the reason steps 7, 8 and 9 aren't required for all newly created sites on Tiddlyhost. That change is in TiddlyWiki 5.1.24 prereleases, but not in 5.1.23, so that's the reason why Tiddlyhost uses a prerelease TiddlyWiki version currently.
+Pull request [#5455](https://github.com/Jermolene/TiddlyWiki5/pull/5455) is the reason steps 7, 8 and 9 aren't required for all newly created sites on Tiddlyhost. That change is in TiddlyWiki 5.2.0 and higher, but not in 5.1.23 and older.
