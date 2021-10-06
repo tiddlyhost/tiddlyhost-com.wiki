@@ -37,10 +37,6 @@ See [TiddlySpot Saver configuration](TiddlySpot-Saver-configuration-for-Tiddlyho
 
 Sure.
 
-### Will you stop rewriting the history and doing force pushes?
-
-Yeah, sorry about that. I'll aim to stop force pushing to 'main', (but I may force push to the 'devel' branch if I feel the need).
-
 ### Is Tiddlyhost free?
 
 For now, yes.
