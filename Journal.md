@@ -1,3 +1,24 @@
+### Oct 6, 2021
+
+#### What's new
+
+* You can now change the site password for your legacy Tiddlyspot sites.
+* We're now using the newly released TiddlyWiki 5.2.0 for new sites, (which I'm happy about since up until now we were using an unstable prerelease build of TiddlyWiki).
+* Some miscellaneous hub improvements.
+
+#### Stats
+
+We now have roughly:
+* 2000 Tiddlyhost sites
+* 7800 Tiddlyspot sites (of the 100,000 ever created)
+** 200 of which have been updated at least once
+** 140 have been "claimed" by a Tiddlyhost user
+* 350 [MAUs](https://en.wikipedia.org/wiki/Active_users)
+* 130 WAUs
+* [93 open issues](https://github.com/simonbaird/tiddlyhost/issues) and [86 closed](https://github.com/simonbaird/tiddlyhost/issues?q=is%3Aissue+is%3Aclosed)
+
+#### What's new
+
 ### Apr 24, 2021
 
 #### What's new
