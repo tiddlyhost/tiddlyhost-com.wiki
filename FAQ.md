@@ -73,7 +73,18 @@ If you just want to run Tiddlyhost on your local workstation, then following the
 
 ### Will Tiddlyspot come back like it was before with 'save to web' support?
 
-~~No~~ ~~Maybe~~ Yes. See [details here](https://tiddlyspot.blogspot.com/2021/03/tiddlyspot-save-to-web-is-back.html).
+~~No~~ ~~Maybe~~ Yes, it's back. See [details here](https://tiddlyspot.blogspot.com/2021/03/tiddlyspot-save-to-web-is-back.html).
+
+### What does it mean to "claim" a Tiddlyspot site
+
+Tiddlyhost users can "claim" a Tiddlyspot site if they know the password. Once you claim a site you will have the ability to:
+
+* See it in your site list
+* Set it to public or private
+* Change the password
+* List it in the Tiddlyspot Hub
+* Add tags and a description
+* (In future) Delete it
 
 ### What about the jsMath plugin for Tiddlyspot sites?
 
