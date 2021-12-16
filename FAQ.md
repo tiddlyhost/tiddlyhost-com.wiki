@@ -1,3 +1,15 @@
+### What is Tiddlyhost?
+
+It's a web site where you can easily create public or private TiddlyWikis with a working save button.
+
+### Why?
+
+There are many ways to set up TiddlyWiki so you can conveniently save, but in general the listed methods are complicated, require installing additional software, and they are sometimes buggy, unsupported, and not well documented. This leads to a bad user experience. Also, because there are so many options it's hard for new users to choose where to start. Tiddlyhost aims to be a solution for that problem. I'd like it to become the default best way to introduce TiddlyWiki to a new user, particularly if they're not already experienced software hackers.
+
+### Will I be 'locked in'?
+
+No. A Tiddlyhost TiddlyWiki is a standard TiddlyWiki. You will always be able to download it and do whatever you want with it.
+
 ### Can I upload my own existing TiddlyWiki file?
 
 Yes.
@@ -17,13 +29,13 @@ You can. See [Using a 5.1.23 or earlier version of TiddlyWiki](Using-a-5.1.23-or
 
 ### Where can I report problems?
 
-Create [an issue](/simonbaird/tiddlyhost/issues) in Github or [send an email](mailto:tiddlyhost@gmail.com).
+Create [an issue](/simonbaird/tiddlyhost/issues) in Github or [send an email](mailto:simon.baird@gmail.com).
 
 ### I signed up but I didn't receive a signup confirmation email
 
 It's possible the signup confirmation email is being classified as spam and either rejected by your email server, or filtered into the spam folder by your email client. FYI the signup confirmation email will be send with a from address of `tiddlyhost@gmail.com`.
 
-If you have spam filtering problems you really can't avoid, [email me](mailto:tiddlyhost@gmail.com) and I'll see what I can do to get you your confirmation code.
+If you have spam filtering problems you really can't avoid, [email me](mailto:simon.baird@gmail.com) and I'll see what I can do to get you your confirmation code.
 
 ### Why can't I permanently set the autosave option?
 
@@ -74,6 +86,8 @@ You can. See [here](https://github.com/simonbaird/tiddlyhost/blob/main/examples/
 ### This is cool, can I buy you a coffee/help out with hosting bills/show my support?
 
 You can donate via Paypal or sponsor via Github Sponsors. See the details [here](https://tiddlyhost.com/donate).
+
+In future you may be able to donate via other methods, or pay for a Tiddlyhost subscription.
 
 ### What if I don't have a PayPal account or a Github Sponsor account?
 
