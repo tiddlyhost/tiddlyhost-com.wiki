@@ -73,11 +73,11 @@ If you just want to run Tiddlyhost on your local workstation, then following the
 
 ### ~~Will~~ Does Tiddlyhost support TiddlyWiki Classic?
 
-~~Maybe~~ ~~Mostly~~. Yes, though very old TiddlyWikis with the older "storeArea" format won't work. See also [#83](/simonbaird/tiddlyhost/issues/83).
+~~Maybe.~~ ~~Mostly.~~ Yes, though very old TiddlyWikis with the older "storeArea" format won't work. See also [#83](/simonbaird/tiddlyhost/issues/83).
 
 ### Will Tiddlyspot come back like it was before with 'save to web' support?
 
-~~No~~ ~~Maybe~~ Yes, it's back. See [details here](https://tiddlyspot.blogspot.com/2021/03/tiddlyspot-save-to-web-is-back.html).
+~~No.~~ ~~Maybe.~~ Yes, it's back. See [details here](https://tiddlyspot.blogspot.com/2021/03/tiddlyspot-save-to-web-is-back.html).
 
 ### What does it mean to "claim" a Tiddlyspot site
 
