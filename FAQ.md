@@ -4,7 +4,7 @@ It's a web site where you can easily create public or private TiddlyWikis with a
 
 ### What is TiddlyWiki?
 
-It's a personal, extensible and customizable wiki written in JavaScript. See [tiddlywiki.com](https://tiddlywiki.com/).
+It's a personal, extensible and customizable wiki written in JavaScript. See [tiddlywiki.com](https://tiddlywiki.com/) for more details.
 
 ### Why?
 
