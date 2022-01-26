@@ -2,9 +2,13 @@
 
 It's a web site where you can easily create public or private TiddlyWikis with a working save button.
 
+### What is TiddlyWiki?
+
+It's a personal, extensible and customizable wiki written in JavaScript. See [tiddlywiki.com](https://tiddlywiki.com/).
+
 ### Why?
 
-There are many ways to set up TiddlyWiki so you can conveniently save, but in general the listed methods are complicated, require installing additional software, and they are sometimes buggy, unsupported, and not well documented. This leads to a bad user experience. Also, because there are so many options it's hard for new users to choose where to start. Tiddlyhost aims to be a solution for that problem. I'd like it to become the default best way to introduce TiddlyWiki to a new user, particularly if they're not already experienced software hackers.
+There are many ways to set up TiddlyWiki so you can conveniently save, but in general the listed methods are complicated, require installing additional software, and they are sometimes buggy, unsupported, and not well documented. This leads to a bad user experience. Also, because there are so many options it's hard for new users to choose where to start. Tiddlyhost aims to be a solution for that problem. I'd like it to become the default best way to introduce TiddlyWiki to a new user, particularly if they're not already experienced hackers.
 
 ### Will I be 'locked in'?
 
