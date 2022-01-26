@@ -1,6 +1,6 @@
 ### What is Tiddlyhost?
 
-It's a web site, at [tiddlyhost.com](https://tiddlyhost.com/), where you can easily create public or private TiddlyWikis with a working save button, and also it's a name for the application that runs on that web site.
+It's a web site, at [tiddlyhost.com](https://tiddlyhost.com/), where you can easily create public or private TiddlyWikis with a working save button, and also it's a name for the application that runs on that web site and its source code.
 
 ### What is TiddlyWiki?
 
