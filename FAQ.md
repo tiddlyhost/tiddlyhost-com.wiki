@@ -49,6 +49,8 @@ See the [explanation here](/simonbaird/tiddlyhost/issues/133).
 
 See [TiddlySpot Saver configuration](TiddlySpot-Saver-configuration-for-Tiddlyhost-and-Tiddlyspot).
 
+(Note that for Tiddlyhost sites, you shouldn't need to worry about it since Tiddlyhost will set it for you automatically.)
+
 ### Can I contribute code or feature suggestions?
 
 Sure.
