@@ -1,5 +1,4 @@
----
-# Jul 24, 2022
+## Jul 24, 2022
 
 ### What's new
 
@@ -48,7 +47,7 @@ We now have roughly:
 We've also survived a server upgrade and a two week fully afk holiday (phew).
 
 ---
-# Oct 6, 2021
+## Oct 6, 2021
 
 ### What's new
 
@@ -69,7 +68,7 @@ We now have roughly:
 * [93 open issues](https://github.com/simonbaird/tiddlyhost/issues) and [86 closed](https://github.com/simonbaird/tiddlyhost/issues?q=is%3Aissue+is%3Aclosed)
 
 ---
-# Apr 24, 2021
+## Apr 24, 2021
 
 ### What's new
 
@@ -82,7 +81,7 @@ We now have roughly:
     * Some caching with memcached.
 
 ---
-# Apr 14, 2021
+## Apr 14, 2021
 
 ### What's new
 
@@ -114,7 +113,7 @@ We now have roughly:
 Let's see... Probably [#87](https://github.com/simonbaird/tiddlyhost/issues/87) and [#3](https://github.com/simonbaird/tiddlyhost/issues/3).
 
 ---
-# Mar 26, 2021
+## Mar 26, 2021
 
 Tiddlyspot "save to web" is back!
 
@@ -129,7 +128,7 @@ _But really, how?_
 See [this PR](https://github.com/simonbaird/tiddlyhost/pull/100) if you really want to know.
 
 ---
-# Mar 10, 2021
+## Mar 10, 2021
 
 What's new:
 * TiddlyWiki Classic support.
@@ -141,7 +140,7 @@ Current focus:
 * How do I create a plugin? (A lot has changed since the old days. I have some learning to do.)
 
 ---
-# Feb 23, 2021
+## Feb 23, 2021
 
 Hub related updates:
 * Clickable tags. [Example](https://tiddlyhost.com/hub/tag/demo).
@@ -166,7 +165,7 @@ Stats:
 * There are currently 41 open issues, and 12 closed.
 
 ---
-# Feb 18, 2021
+## Feb 18, 2021
 
 According to [this blog post](http://tiddlyspot.blogspot.com/2021/02/announcing-tiddlyhostcom.html), we've launched. The "hub" is somewhat experimental, but I think it has some potential.
 
@@ -176,7 +175,7 @@ Recent new features:
 * Clickable tags
 
 ---
-# Feb 12, 2021
+## Feb 12, 2021
 
 [Let's Encrypt](https://letsencrypt.org/) is awesome. We're live! See
 [31e9371](/simonbaird/tiddlyhost/commit/31e9371e7795a4b7bd10cae52e52b340d6fdf933)
@@ -186,7 +185,7 @@ I'm not sure if it's production ready yet, so let's proceed slowly until I have
 a better idea how stable things are on the current hosting solution.
 
 ---
-# Jan 03, 2021
+## Jan 03, 2021
 
 (From original [README.md](/simonbaird/tiddlyhost/commit/bc00a30a4f2b8890cd0ff0101ed9ecf2cd56682a))
 
