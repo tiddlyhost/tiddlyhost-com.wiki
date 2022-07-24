@@ -1,13 +1,63 @@
-### Oct 6, 2021
+---
+# Jul 24, 2022
 
-#### What's new
+### What's new
+
+It's been a while since I updated this, so let's see... Quite a lot probably.
+
+#### [Feather Wiki](https://feather.wiki/) support
+
+As [announced on twitter](https://twitter.com/tiddlyhost/status/1531381418869366787), Tiddlyhost now supports a non-Tiddlywiki wiki called Feather Wiki. To paraphrase Feather Wiki's creator, "like TiddlyWiki but simpler and smaller". Even though it's less than 65KB, (TiddlyWiki is 2.3MB for comparison), it packs in a lot of features, including WYSIWYG and Markdown editing, and plugin support.
+
+When I heard about Feather Wiki, I was curious to see how hard it would be to create a TiddlyWiki style "put saver". Long story short it was [not too hard](https://codeberg.org/Alamantus/FeatherWiki/pulls/5/files)), and with a little [Tiddlyhost tweaking](https://github.com/simonbaird/tiddlyhost/pull/226) Feather Wiki support was launched.
+
+#### Improved emails
+
+Also [mentioned on twitter](https://twitter.com/tiddlyhost/status/1542824827068850177), Tiddlyhost emails are no longer the default plain text that comes with Devise. Now they're prettier and the text explanations are (hopefully) much better than they were before.
+
+#### Put saver support
+
+This is more of an "under the hood" feature. As you probably know, TiddlyWiki supports multiple different saving methods, two of which are relevant to Tiddlyhost. The "upload" method is backwards compatible with the old "Upload Plugin" that was used for the original Tiddlyspot. There's also the "put" saver which is newer, more standards based and should work with any server implementing Webdav.
+
+Currently the default on Tiddlyhost is the upload saver, but the plan for the future is to make the put saver the default. You can try it now by checking "Enable put saver" under advanced settings. It should work with any TiddlyWiki 5 site, but there failure handling is nicer for version 5.2.3 or better.
+
+One advantage of supporting put saving on Tiddlyhost is that it allowed the Feather Wiki support mentioned above. Another is that we can do some extra checking to help avoid accidentally overwriting changes when saving the same site in two different devices or browser tabs. There's some discussion about that in [#219](https://github.com/simonbaird/tiddlyhost/issues/219).
+
+### In progress
+
+#### Subscription support
+
+Support for upgrading to "Tiddlyhost Premium" (or something) with a monthly subscription handled by [Stripe](https://stripe.com) is pretty much done now, but not yet live. I'm still figuring out what features will be unlocked once you upgrade. It's likely the first one will be...
+
+#### Version history
+
+It should be easy enough to view and recover older versions of your site. This could be useful if you deleted some tiddlers by mistake, or just want to revert to a previous version. Since the storage costs are going to be significantly higher, this is likely to be non-free feature.
+
+#### Site thumbnails
+
+It's nice to have a preview thumbnail of each site. I have this working locally, but I want to rework the sites list a little before launching it, and consider how to incorporate it into the [hub listings](https://tiddlyhost.com/hub) and make it look good.
+
+### Stats
+
+We now have roughly:
+* 5,000 Tiddlyhost sites (though a significant number of them are likely abandoned)
+* 11,000 Tiddlyspot sites (of the 100,000 ever created)
+* 440 [MAUs](https://en.wikipedia.org/wiki/Active_users) and 174 WAUs
+* [107 open issues](https://github.com/simonbaird/tiddlyhost/issues) and [117 closed](https://github.com/simonbaird/tiddlyhost/issues?q=is%3Aissue+is%3Aclosed)
+
+We've also survived a server upgrade and a two week fully afk holiday (phew).
+
+---
+# Oct 6, 2021
+
+### What's new
 
 * We're now using the newly released TiddlyWiki 5.2.0 for new sites, (which I'm happy about since up until now we were using an unstable prerelease build of TiddlyWiki).
 * An updated [FAQ](FAQ) which describes how to upgrade sites to the latest version of TiddlyWiki.
 * You can now change the site password for your claimed legacy Tiddlyspot sites.
 * Some miscellaneous hub improvements.
 
-#### Stats
+### Stats
 
 We now have roughly:
 * 2000 Tiddlyhost sites
@@ -18,9 +68,10 @@ We now have roughly:
 * 130 WAUs
 * [93 open issues](https://github.com/simonbaird/tiddlyhost/issues) and [86 closed](https://github.com/simonbaird/tiddlyhost/issues?q=is%3Aissue+is%3Aclosed)
 
-### Apr 24, 2021
+---
+# Apr 24, 2021
 
-#### What's new
+### What's new
 
 * Tiddlyhost is now officially listed as a saving option [on TiddlyWiki.com](https://tiddlywiki.com/#Saving%20on%20TiddlyHost)!
 * Some [new docs](TiddlySpot-Saver-configuration-for-Tiddlyhost-and-Tiddlyspot) which explain how the "TiddlySpot Saver" configuration works look for Tiddlyhost and Tiddlyspot.
@@ -30,9 +81,10 @@ We now have roughly:
     * Sites are now stored (zlib) compressed.
     * Some caching with memcached.
 
-### Apr 14, 2021
+---
+# Apr 14, 2021
 
-#### What's new
+### What's new
 
 * Tags and description for your claimed Tiddlyspot sites
 * Tiddlyspot sites in the Hub
@@ -47,7 +99,7 @@ We now have roughly:
 * Remember sort option when clicking users and tags in the hub
 * Some improvements to the site settings edit form
 
-#### Some stats
+### Some stats
 
 We now have roughly:
 * 500 sites
@@ -57,12 +109,12 @@ We now have roughly:
 * [68 open issues](https://github.com/simonbaird/tiddlyhost/issues) and [60 closed](https://github.com/simonbaird/tiddlyhost/issues?q=is%3Aissue+is%3Aclosed)
 
 
-#### Current focus
+### Current focus
 
 Let's see... Probably [#87](https://github.com/simonbaird/tiddlyhost/issues/87) and [#3](https://github.com/simonbaird/tiddlyhost/issues/3).
 
 ---
-### Mar 26, 2021
+# Mar 26, 2021
 
 Tiddlyspot "save to web" is back!
 
@@ -77,7 +129,7 @@ _But really, how?_
 See [this PR](https://github.com/simonbaird/tiddlyhost/pull/100) if you really want to know.
 
 ---
-### Mar 10, 2021
+# Mar 10, 2021
 
 What's new:
 * TiddlyWiki Classic support.
@@ -89,7 +141,7 @@ Current focus:
 * How do I create a plugin? (A lot has changed since the old days. I have some learning to do.)
 
 ---
-### Feb 23, 2021
+# Feb 23, 2021
 
 Hub related updates:
 * Clickable tags. [Example](https://tiddlyhost.com/hub/tag/demo).
@@ -114,7 +166,7 @@ Stats:
 * There are currently 41 open issues, and 12 closed.
 
 ---
-### Feb 18, 2021
+# Feb 18, 2021
 
 According to [this blog post](http://tiddlyspot.blogspot.com/2021/02/announcing-tiddlyhostcom.html), we've launched. The "hub" is somewhat experimental, but I think it has some potential.
 
@@ -124,7 +176,7 @@ Recent new features:
 * Clickable tags
 
 ---
-### Feb 12, 2021
+# Feb 12, 2021
 
 [Let's Encrypt](https://letsencrypt.org/) is awesome. We're live! See
 [31e9371](/simonbaird/tiddlyhost/commit/31e9371e7795a4b7bd10cae52e52b340d6fdf933)
@@ -134,7 +186,7 @@ I'm not sure if it's production ready yet, so let's proceed slowly until I have
 a better idea how stable things are on the current hosting solution.
 
 ---
-### Jan 03, 2021
+# Jan 03, 2021
 
 (From original [README.md](/simonbaird/tiddlyhost/commit/bc00a30a4f2b8890cd0ff0101ed9ecf2cd56682a))
 
