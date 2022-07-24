@@ -19,7 +19,7 @@ Also [mentioned on twitter](https://twitter.com/tiddlyhost/status/15428248270688
 
 This is more of an "under the hood" feature. As you probably know, TiddlyWiki supports multiple different saving methods, two of which are relevant to Tiddlyhost. The "upload" method is backwards compatible with the old "Upload Plugin" that was used for the original Tiddlyspot. There's also the "put" saver which is newer, more standards based and should work with any server implementing Webdav.
 
-Currently the default on Tiddlyhost is the upload saver, but the plan for the future is to make the put saver the default. You can try it now by checking "Enable put saver" under advanced settings. It should work with any TiddlyWiki 5 site, but there failure handling is nicer for version 5.2.3 or better.
+Currently the default on Tiddlyhost is the upload saver, but the plan for the future is to make the put saver the default. You can try it now by checking "Enable put saver" under advanced settings. It should work with any TiddlyWiki 5 site, but the failure handling is nicer for version 5.2.3 or better.
 
 One advantage of supporting put saving on Tiddlyhost is that it allowed the Feather Wiki support mentioned above. Another is that we can do some extra checking to help avoid accidentally overwriting changes when saving the same site in two different devices or browser tabs. There's some discussion about that in [#219](https://github.com/simonbaird/tiddlyhost/issues/219).
 
