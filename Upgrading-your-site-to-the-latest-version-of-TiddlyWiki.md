@@ -1,6 +1,6 @@
 # 1. Download your site
 
-* Make sure you're logged in to Tiddlyhost, the click "Home" to view your [sites list](https://tiddlyhost.com/sites).
+* Make sure you're logged in to Tiddlyhost, then click "Home" to view your [sites list](https://tiddlyhost.com/sites).
 * Find the site you want to upgrade and click its "..." actions menu and select "Download".
 * Identify where the downloaded file was saved. (Usually it's in your "Downloads" directory but it depends on how your browser is configured.)
 
