@@ -8,7 +8,7 @@
 
 * Visit https://tiddlywiki.com/upgrade.html
 * Click the big button to upload your TiddlyWiki
-* Find the TiddlyWiki file you downloaded in step 1 and select it
+* Find the TiddlyWiki file you just downloaded and select it
 * Review the list of tiddlers being imported. (I think it's generally safe to leave the default selections as they are.)
 * Click the "Upgrade" button
 * Click the green "Saved upgraded TiddlyWiki button" which should download a new file called "upgrade.html".
