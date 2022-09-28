@@ -31,6 +31,8 @@ You can. See [Using a 5.1.23 or earlier version of TiddlyWiki](Using-a-5.1.23-or
 * Confirm the new upgraded html file works okay by opening it in your browser.
 * Upload the new file to your site via the "Actions" menu at [Tiddlyhost](https://tiddlyhost.com/).
 
+There's a more detailed guide at [Upgrading your site to the latest version of TiddlyWiki](Upgrading-your-site-to-the-latest-version-of-TiddlyWiki).
+
 ### Where can I report problems?
 
 Create [an issue](/simonbaird/tiddlyhost/issues) in Github or [send an email](mailto:simon.baird@gmail.com).
