@@ -20,7 +20,7 @@
 
 # 4. Upload the new TiddlyWiki file to your Tiddlyhost site
 
-* Back on the [sites list](https://tiddlyhost.com/sites), find the site you're upgrading, click the "..." actions menu and select "Upload".
+* Back on the [sites list](https://tiddlyhost.com/sites), find the site you're upgrading, click the "..." actions menu and select "Upload". Tip: Be extra careful to choose the correct site.
 * Click the "Choose file to upload" button and select the new "upgrade.html" that you verified in the previouis step.
 * Click the "Upload file" button and click "Ok" to confirm.
 
