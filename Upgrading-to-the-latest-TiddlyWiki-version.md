@@ -11,22 +11,22 @@
 * Find the TiddlyWiki file you just downloaded and select it
 * Review the list of tiddlers being imported. (I think it's generally safe to leave the default selections as they are.)
 * Click the "Upgrade" button
-* Click the green "Saved upgraded TiddlyWiki button" which should download a new file called "upgrade.html".
-* Identify where that file was downloaded to. (Once again it's usually the "Downloads" directory.)
+* Click the green "Save upgraded TiddlyWiki button" which should cause a new file to be downloaded called "upgrade.html".
+* Identify where that file was saved. (Once again it's usually the "Downloads" directory.)
 
 # 3. Verify the upgrade
 
-* Open the upgrade.html file and make sure it works as expected. (It should usually work, but it's sensible to test it. There might be plugin or other compatibility problems, so it's worthwhile checking.)
+* Open the newly downloaed `upgrade.html` file and make sure it works as expected. (It's likely to work fine, but there might be plugin or other compatibility problems, so it's worthwhile checking.)
 
 # 4. Upload the new TiddlyWiki file to your Tiddlyhost site
 
-* Back on the [sites list](https://tiddlyhost.com/sites), find the site your upgrading, click the "..." actions menu and select "Upload".
-* Click the "Choose file to upload" button and select the new "upgrade.html" that you verified in step 3.
-* Click the "Upload file" button and "Ok" to confirm.
+* Back on the [sites list](https://tiddlyhost.com/sites), find the site you're upgrading, click the "..." actions menu and select "Upload".
+* Click the "Choose file to upload" button and select the new "upgrade.html" that you verified in the previouis step.
+* Click the "Upload file" button and click "Ok" to confirm.
 
-# 5. Reload and save to confirm everything is working
+# 5. Confirm the upload was successful and that everything is working
 
 * View your newly upgraded site online at its usual Tiddlyhost url. (Make sure you hit reload to ensure you have the latest freshly updated version.)
-* Optionally you can confirm the TiddlyWiki version by putting `<<version>>` inside a tiddler.
-* Click the save button and confirm it saves as per usual.
-* (In the unlikely event that something is broken at this point, you can restore the previous version of your site by redoing the upload step and selecting the originally downloaded TiddlyWiki file instead of the upgraded one.)
+* Optionally you can verify the TiddlyWiki version by putting `<<version>>` inside a tiddler's content and seeing what it says.
+* Click the save button and confirm that the site saves as per usual.
+* (In the unlikely event that something is broken at this point, you can restore the previous version of your site by redoing the upload step and selecting the originally downloaded TiddlyWiki file instead of the upgraded file.)
