@@ -11,7 +11,7 @@
 * Find the TiddlyWiki file you just downloaded and select it
 * Review the list of tiddlers being imported. (I think it's generally safe to leave the default selections as they are.)
 * Click the "Upgrade" button
-* Click the green "Save upgraded TiddlyWiki button" which should cause a new file to be downloaded called "upgrade.html".
+* Click the green "Save upgraded TiddlyWiki button" which should cause a new file to be downloaded called `upgrade.html`.
 * Identify where that file was saved. (Once again it's usually the "Downloads" directory.)
 
 # 3. Verify the upgrade
