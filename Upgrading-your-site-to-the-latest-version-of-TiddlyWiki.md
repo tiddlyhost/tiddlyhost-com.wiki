@@ -1,3 +1,14 @@
+## Overview
+
+There's no built-in "upgrade site" functionality in Tiddlyhost, so you need to do the following:
+* Download your site to a local file
+* Upgrade the local file using the [TiddlyWiki Upgrade Wizard](https://tiddlywiki.com/upgrade.html), just like you would for any other TiddlyWiki file, then
+* Upload it back to Tiddlyhost
+
+The following instructions will walk you through that process in more detail.
+
+## Detailed step-by-step instructions
+
 ### 1. Download your site
 
 * Make sure you're logged in to Tiddlyhost then click "Home" to view your [sites list](https://tiddlyhost.com/sites)
@@ -6,7 +17,7 @@
 
 ### 2. Upgrade the downloaded TiddlyWiki file
 
-* Visit https://tiddlywiki.com/upgrade.html
+* Visit the [TiddlyWiki Upgrade Wizard](https://tiddlywiki.com/upgrade.html) at [tiddlywiki.com/upgrade.html](https://tiddlywiki.com/upgrade.html)
 * Click the big button to upload your TiddlyWiki
 * Find the TiddlyWiki file you just downloaded and select it
 * Review the list of tiddlers being imported. (I think it's generally safe to leave the default selections as they are)
