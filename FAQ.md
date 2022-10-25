@@ -6,6 +6,10 @@ It's a web site, at [tiddlyhost.com](https://tiddlyhost.com/), where you can eas
 
 There are many ways to set up TiddlyWiki so you can conveniently save, but in general the listed methods are complicated, require installing additional software, and they are sometimes buggy, unsupported, and not well documented. This leads to a bad user experience. Also, because there are so many options it's hard for new users to choose where to start. Tiddlyhost aims to be a solution for that problem. I'd like it to become the default best way to introduce TiddlyWiki to a new user, particularly if they're not already experienced hackers.
 
+### What about experienced hackers though?
+
+I would say even experienced hackers could enjoy having a simple, reliable way to access and save their TiddlyWikis across multiple devices via the internet.
+
 ### What is TiddlyWiki?
 
 It's a personal, extensible and customizable wiki written in JavaScript. See [tiddlywiki.com](https://tiddlywiki.com/) for more details.
@@ -26,12 +30,7 @@ You can. See [Using a 5.1.23 or earlier version of TiddlyWiki](Using-a-5.1.23-or
 
 ### How can I upgrade my site to a newer version of TiddlyWiki?
 
-* Download your site via the "Actions" menu at [Tiddlyhost](https://tiddlyhost.com/).
-* Follow the instructions at https://tiddlywiki.com/upgrade.html to upgrade.
-* Confirm the new upgraded html file works okay by opening it in your browser.
-* Upload the new file to your site via the "Actions" menu at [Tiddlyhost](https://tiddlyhost.com/).
-
-There's a more detailed guide at [Upgrading your site to the latest version of TiddlyWiki](Upgrading-your-site-to-the-latest-version-of-TiddlyWiki).
+See [Upgrading your site to the latest version of TiddlyWiki](Upgrading-your-site-to-the-latest-version-of-TiddlyWiki).
 
 ### Where can I report problems?
 
@@ -73,7 +72,7 @@ Yes.
 
 I'll do my best to answer questions, but you're going to need to have some experience with building and deploying web applications. My intention is to write some docs on how to do it, but it won't be soon. See also [#23](/simonbaird/tiddlyhost/issues/23).
 
-If you just want to run Tiddlyhost on your local workstation, then following the steps in the README.md should get you there.
+If you just want to run Tiddlyhost on your laptop or local workstation, then following the steps in the README.md should get you there.
 
 ### ~~Will~~ Does Tiddlyhost support TiddlyWiki Classic?
 
@@ -102,23 +101,24 @@ It's works now also.
 
 You can. See [here](https://github.com/simonbaird/tiddlyhost/blob/main/examples/thost-downloader) for an example.
 
+### Is there a way to access my tiddler data directly?
+
+See [Accessing Tiddlyhost data as JSON](Accessing-Tiddlyhost-data-as-JSON).
+
 ### This is cool, can I buy you a coffee/help out with hosting bills/show my support?
 
-You can donate via Paypal or sponsor via Github Sponsors. See the details [here](https://tiddlyhost.com/donate).
+You can donate via Paypal, Github Sponsors or Buy Me a Coffee. See the details [here](https://tiddlyhost.com/donate).
 
 In future you may be able to donate via other methods, or pay for a Tiddlyhost subscription.
 
-### What if I don't have a PayPal account or a Github Sponsor account?
-
-I think you can still donate with a credit card without signing up for a PayPal account. I'm not sure about Github.
-
 ### Are there any other ways to help or show support?
 
-* Delete old sites if you're not using them.
-* Don't embed large media files in your site. Tiddlyhost will struggle with very large TiddlyWiki files.
+* Delete old sites if you're not using them since it helps reduce storage requirements.
+* Don't embed large media files in your site since it creates very large TiddlyWiki files that cause problems for Tiddlyhost.
 * Report bugs or suggest ideas. (See above for how to do it.)
 * Review the [issue list](/simonbaird/tiddlyhost/issues) and contribute to discussions there.
 * Follow the [Tiddlyspot Blog](https://tiddlyspot.blogspot.com/).
 * Follow [Tiddlyhost on Twitter](https://twitter.com/tiddlyhost).
-* Join the [TiddlyWiki Google Group/Mailing List](https://groups.google.com/g/tiddlywiki) and participate in Tiddlyhost related discussions there.
+* Join the [TiddlyWiki 5 Discourse](https://talk.tiddlywiki.org/) or the [TiddlyWiki Google Group/Mailing List](https://groups.google.com/g/tiddlywiki) and participate in Tiddlyhost related discussions there.
 * Tell your friends about Tiddlyhost.
+* [Email me](mailto:simon.baird@gmail.com) some feedback.
