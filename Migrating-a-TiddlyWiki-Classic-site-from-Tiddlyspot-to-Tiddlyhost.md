@@ -1,8 +1,7 @@
-Replace "simon" with the name of the site you want to migrate.
 
 1. **Download a copy of the old site**
 
-    - Click <https://simon.tiddlyspot.com/download> and it should save it to your Downloads folder.
+    - Type <https://sitename.tiddlyspot.com/download> into your browser and it should save it to your Downloads folder. (Replace "sitename" with the name of the site you want to migrate.)
 
 2. **Create a new "Classic" site on Tiddlyhost**
 
