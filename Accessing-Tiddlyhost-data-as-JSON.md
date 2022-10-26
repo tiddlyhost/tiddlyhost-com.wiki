@@ -5,8 +5,8 @@ Here are some example urls to show how it works. To use these with your site, re
 * <https://simon.tiddlyhost.com/tiddlers.json><br>All non-system tiddlers as JSON.
 * <https://simon.tiddlyhost.com/tiddlers.json?pretty=1><br>The `pretty` param add line breaks and indentation for readability.
 * <https://simon.tiddlyhost.com/tiddlers.json?pretty=1&skinny=1><br>The `skinny` param means exclude the tiddlers' text, which is useful if you just want a list of the tiddlers and don't need the full content.
-* <https://simon.tiddlyhost.com/tiddlers.json?pretty=1&skinny=1&include_system=1><br>Add the `include_system` param if you do want system tiddlers to be included.
-* <https://simon.tiddlyhost.com/tiddlers.json?title=Hello><br>The `title` param lets you specify one single tiddler
+* <https://simon.tiddlyhost.com/tiddlers.json?pretty=1&skinny=1&include_system=1><br>Add the `include_system` param if you do want system tiddlers to be included. Beware that `$:/core` will show up in this list and it is extremely large.
+* <https://simon.tiddlyhost.com/tiddlers.json?title=Hello&pretty=1><br>The `title` param lets you specify one single tiddler
 * <https://simon.tiddlyhost.com/tiddlers.json?title[]=Hello&title[]=About%20Tiddlyhost&pretty=1><br>It's possible to specify more than one title using this specially formatted `title` param.
 
 The url params can be combined as required to pick out the data you want.
