@@ -1,4 +1,4 @@
-You can use TiddlyWiki 5.1.23 or older instead of the default (currently 5.2.0), but there are some extra steps needed.
+You can use TiddlyWiki 5.1.23 or older instead of the default latest version, but there are some extra steps needed.
 
 ### Upload TiddlyWiki file
 
