@@ -1,5 +1,7 @@
 You can use TiddlyWiki 5.1.23 or older instead of the default latest version, but there are some extra steps needed.
 
+Alternatively you could [upgrade your site](Upgrading-your-site-to-the-latest-version-of-TiddlyWiki) which is fully compatible with Tiddlyhost making the additional steps unnecessary.
+
 ### Upload TiddlyWiki file
 
 (This is just the usual way to upload to your site.)
