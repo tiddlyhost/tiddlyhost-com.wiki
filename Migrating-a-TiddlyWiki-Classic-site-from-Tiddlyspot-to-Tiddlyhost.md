@@ -1,3 +1,4 @@
+_Note: These instructions are intended for TiddlyWiki Classic. For TiddlyWiki 5 the concept is the same but the process is simpler. Because there's no need to remove the old plugins, you can just download from Tiddlyspot and then immediately upload to Tiddlyhost. However if your TiddlyWiki is older than version 5.2.0 you might want to [upgrade it](Upgrading-your-site-to-the-latest-version-of-TiddlyWiki) to avoid the need for [this workaround](Using-a-5.1.23-or-earlier-version-of-TiddlyWiki)._
 
 1. **Download a copy of the old site**
 
