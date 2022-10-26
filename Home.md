@@ -1,4 +1,8 @@
 Welcome to the Tiddlyhost wiki!
 
 * [FAQ](FAQ) - A list of frequently asked questions
+* Guides
+    * [Upgrading your site to the latest version of TiddlyWiki](Upgrading-your-site-to-the-latest-version-of-TiddlyWiki)
+    * [Using a 5.1.23 or earlier version of TiddlyWiki](Using-a-5.1.23-or-earlier-version-of-TiddlyWiki)
+    * [Accessing Tiddlyhost data as JSON](Accessing-Tiddlyhost-data-as-JSON)
 * [Journal](Journal) - Sporadically updated notes on development progress
