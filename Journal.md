@@ -1,3 +1,13 @@
+## Nov 08, 2022
+
+### What's new
+
+- Thumbnail images for hub sites, then later for all sites
+- Grid view featuring thumbnail images
+- Fix a bug causing data loss in some cases
+- New site type chooser when creating sites
+- New access type chooser in site settings
+
 ## Jul 24, 2022
 
 ### What's new
