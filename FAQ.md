@@ -14,6 +14,10 @@ I would say even an experienced hacker might find some use for a simple, reliabl
 
 It's a personal, extensible and customizable wiki written in JavaScript. See [tiddlywiki.com](https://tiddlywiki.com/) for more details.
 
+### What is Feather Wiki?
+
+It's a very new (launched May 2022) TiddlyWiki-style wiki. From the [about page](https://feather.wiki/?page=about), "...like TiddlyWiki but with the smallest file size possible and a style more reminiscent of certain other popular wikis". It's 50 times smaller than TiddlyWiki and has a very impressive feature list. Personally I think it has enormous potential, which is why I'm super happy about being able to support it on Tiddlyhost.
+
 ### Will I be 'locked in'?
 
 No. A Tiddlyhost TiddlyWiki is a standard TiddlyWiki. You will always be able to download it and do whatever you want with it.
@@ -93,9 +97,9 @@ Tiddlyhost users can "claim" a Tiddlyspot site if they know the password. Once y
 * Add tags and a description
 * (In future) Delete it
 
-### What about the jsMath plugin for Tiddlyspot sites?
+### What about the jsMath plugin for Tiddlyspot sites running TiddlyWiki Classic?
 
-It's works now also.
+It works now also.
 
 ### Can I write a script to regularly backup my site?
 
