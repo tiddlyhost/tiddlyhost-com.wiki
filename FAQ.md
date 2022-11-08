@@ -8,7 +8,7 @@ There are many ways to set up TiddlyWiki so you can conveniently save, but in ge
 
 ### What about experienced hackers though?
 
-I would say even experienced hackers could enjoy having a simple, reliable way to access and save their TiddlyWikis across multiple devices via the internet.
+I would say even an experienced hacker might find some use for a simple, reliable way to access and save their TiddlyWikis across multiple devices via the internet.
 
 ### What is TiddlyWiki?
 
