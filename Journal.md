@@ -8,6 +8,15 @@
 - Added new UI for choosing the site type when creating sites
 - Added new UI for choosing between private, public and hub listed
 
+### Stalled
+- Subscription support. I'm still trying to figure out what to "unlock" for subscribed users and how to implement it.
+- Tracking and restoring older versions of sites. I still like this idea but I haven't made progress with it.
+
+### Coming up maybe
+- Use put saver by default for TW 5.2.3 or higher.
+- Getting ready to sunset the "recover an old Tiddlyspot site from the Dreamhost bucket", see also [this blog post](https://tiddlyspot.blogspot.com/2022/09/last-chance-to-revive-old-tiddlyspot.html).
+
+---
 ## Jul 24, 2022
 
 ### What's new
