@@ -16,7 +16,9 @@ It's a personal, extensible and customizable wiki written in JavaScript. See [ti
 
 ### What is Feather Wiki?
 
-It's a very new (launched May 2022) TiddlyWiki-style wiki. From the [about page](https://feather.wiki/?page=about), "...like TiddlyWiki but with the smallest file size possible and a style more reminiscent of certain other popular wikis". It's 50 times smaller than TiddlyWiki and has a very impressive feature list. Personally I think it has enormous potential, which is why I'm super happy about being able to support it on Tiddlyhost.
+It's a very new TiddlyWiki-style wiki launched in May 2022. From the [about page](https://feather.wiki/?page=about), "...like TiddlyWiki but with the smallest file size possible and a style more reminiscent of certain other popular wikis".
+
+Feather Wiki is around one 40th the size of TiddlyWiki (56 KB vs 2300 KB) and has an impressive feature list. Personally I think it has enormous potential, which is why I'm super happy about being able to support it on Tiddlyhost.
 
 ### Will I be 'locked in'?
 
