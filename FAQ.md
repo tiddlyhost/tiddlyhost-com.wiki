@@ -56,6 +56,10 @@ See [TiddlySpot Saver configuration](TiddlySpot-Saver-configuration-for-Tiddlyho
 
 (Note that for Tiddlyhost sites, you shouldn't need to worry about it since Tiddlyhost will set it for you automatically.)
 
+### What is the "put" saver and how does it differ from the "upload" saver
+
+See [About the two different save methods](About-the-two-different-save-methods).
+
 ### Can I contribute code or feature suggestions?
 
 Sure.
