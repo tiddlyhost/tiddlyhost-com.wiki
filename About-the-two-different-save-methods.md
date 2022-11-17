@@ -27,10 +27,10 @@ This is still not a great user experience - it would be better if Tiddlyhost cou
 
 If, for some reason, you need to force a particular save method to be used you can do that using the check boxes under "Advanced options" in a site's setting page. You can use those options to override the defaults and force newer TiddlyWikis to use the upload saver, and older TiddlyWikis to use the put saver.
 
-Note that the error messages will be less verbose when using the put saver for TiddlyWiki versions older than 5.2.3[^1]. For example you might see just `File changed on server` without the additional explanation shown in the example above. Apart from that it should work fine and it will still prevent you from overwriting newer changes. The lack of the longer explanation message is the reason I don't want to make put saving the default for all TiddlyWiki5 sites, but you can opt in if you wish.
+Note that the error messages will be less verbose when using the put saver for TiddlyWiki versions older than 5.2.3 \[1\]. For example you might see just `File changed on server` without the additional explanation shown in the example above. Apart from that it should work fine and it will still prevent you from overwriting newer changes. The lack of the longer explanation message is the reason I don't want to make put saving the default for all TiddlyWiki5 sites, but you can opt in if you wish.
 
 Note also that Tiddly _spot_ sites will continue to only support upload saving. Put saving is only for Tiddlyhost.
 
------
+<br><br><br>
 
-[^1]: See https://github.com/Jermolene/TiddlyWiki5/pull/5638 and https://github.com/Jermolene/TiddlyWiki5/pull/6589 for related changes.
+<sub>\[1\] [#5638](https://github.com/Jermolene/TiddlyWiki5/pull/5638) and [#6589](https://github.com/Jermolene/TiddlyWiki5/pull/6589) are related to the error handling for put saves.</sub>
