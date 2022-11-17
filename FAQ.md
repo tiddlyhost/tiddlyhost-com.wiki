@@ -1,24 +1,25 @@
 ### What is Tiddlyhost?
 
-It's a web site, at [tiddlyhost.com](https://tiddlyhost.com/), where you can easily create public or private TiddlyWikis with a working save button, and also it's a name for the application that runs on that web site and its source code.
+It's a web site, at [tiddlyhost.com](https://tiddlyhost.com/), where you can easily create public or private TiddlyWikis with a working save button, and also it's a name for the application that runs on that web site, and its source code.
 
 ### Why?
 
-There are many ways to set up TiddlyWiki so you can conveniently save, but in general the listed methods are complicated, require installing additional software, and they are sometimes buggy, unsupported, and not well documented. This leads to a bad user experience. Also, because there are so many options it's hard for new users to choose where to start. Tiddlyhost aims to be a solution for that problem. I'd like it to become the default best way to introduce TiddlyWiki to a new user, particularly if they're not already experienced hackers.
+There are many ways to set up TiddlyWiki so you can conveniently save, but in general the methods are complicated, and require installing additional software, which is sometimes buggy, unsupported, and not well documented. This leads to a bad user experience which can turn people away from TiddlyWiki. Also, because there are so many options it's hard for new potential TiddlyWiki users to know where to start. Tiddlyhost aims to be a solution for these problems by providing a simple, reliable, easy to understand way to get started with TiddlyWiki.
 
 ### What about experienced hackers though?
 
-I would say even an experienced hacker might find some use for a simple, reliable way to access and save their TiddlyWikis across multiple devices via the internet.
+Even if you do have the know-how and patience to get one of the many other TiddlyWiki save methods working, you might still find some value in a simple, reliable hosting service that lets you access and save your TiddlyWikis across multiple devices via the internet, and also lets you share your creations via the [Tiddlyhost Hub](https://tiddlyhost.com/hub).
 
 ### What is TiddlyWiki?
 
-It's a personal, extensible and customizable wiki written in JavaScript. See [tiddlywiki.com](https://tiddlywiki.com/) for more details.
+TiddlyWiki is the highly popular, personal, extensible and customizable wiki written in JavaScript. See [tiddlywiki.com](https://tiddlywiki.com/) for more details.
 
 ### What is Feather Wiki?
 
-It's a very new TiddlyWiki-style wiki launched in May 2022. From the [about page](https://feather.wiki/?page=about), "...like TiddlyWiki but with the smallest file size possible and a style more reminiscent of certain other popular wikis".
+Feather Wiki is a new TiddlyWiki-style wiki launched in May 2022. From the [about page](https://feather.wiki/?page=about):
+> ...like TiddlyWiki but with the smallest file size possible and a style more reminiscent of certain other popular wikis.
 
-Feather Wiki is around one 40th the size of TiddlyWiki (56 KB vs 2300 KB) and has an impressive feature list. Personally I think it has enormous potential, which is why I'm super happy about being able to support it on Tiddlyhost.
+Feather Wiki is around one 40th the size of TiddlyWiki - 56 KB vs 2300 KB - and has an impressive feature list including Markdown and WYSIWYG editing. I think it has enormous potential, which is why I'm super happy about being able to support it on Tiddlyhost.
 
 ### Will I be 'locked in'?
 
@@ -58,7 +59,7 @@ See [TiddlySpot Saver configuration](TiddlySpot-Saver-configuration-for-Tiddlyho
 
 (Note that for Tiddlyhost sites, you shouldn't need to worry about it since Tiddlyhost will set it for you automatically.)
 
-### What is the "put" saver and how does it differ from the "upload" saver
+### What is the "put" saver and how does it differ from the "upload" saver?
 
 See [About the two different save methods](About-the-two-different-save-methods).
 
