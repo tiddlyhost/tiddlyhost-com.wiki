@@ -6,4 +6,5 @@ Welcome to the Tiddlyhost wiki!
     * [Using a 5.1.23 or earlier version of TiddlyWiki](Using-a-5.1.23-or-earlier-version-of-TiddlyWiki)
     * [Migrating a TiddlyWiki Classic site from Tiddlyspot to Tiddlyhost](Migrating-a-TiddlyWiki-Classic-site-from-Tiddlyspot-to-Tiddlyhost)
     * [Accessing Tiddlyhost data as JSON](Accessing-Tiddlyhost-data-as-JSON)
+    * [About the two different save methods](About-the-two-different-save-methods)
 * [Journal](Journal) - Sporadically updated notes on development progress
