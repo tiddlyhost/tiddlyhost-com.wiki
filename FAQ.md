@@ -53,6 +53,10 @@ If you have spam filtering problems you really can't avoid, [email me](mailto:si
 
 See the [explanation here](/simonbaird/tiddlyhost/issues/133).
 
+### Can I share my prefered TiddlyWiki setup as a template for other users?
+
+See [Sharing your customized TiddlyWiki-"edition" as a template on Tiddlyhost](Sharing-your-customized-TiddlyWiki-"edition"-as-a-template-on-Tiddlyhost).
+
 ### How should the "TiddlySpot Saver" be configured for Tiddlyhost and for Tiddlyspot
 
 See [TiddlySpot Saver configuration](TiddlySpot-Saver-configuration-for-Tiddlyhost-and-Tiddlyspot).
