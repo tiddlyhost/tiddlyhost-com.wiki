@@ -55,7 +55,7 @@ See the [explanation here](/simonbaird/tiddlyhost/issues/133).
 
 ### Can I share my prefered TiddlyWiki setup as a template for other users?
 
-See [Sharing your customized TiddlyWiki-"edition" as a template on Tiddlyhost](Sharing-your-customized-TiddlyWiki-"edition"-as-a-template-on-Tiddlyhost).
+See [Sharing your customized TiddlyWiki "edition" as a template on Tiddlyhost](Sharing-your-customized-TiddlyWiki-"edition"-as-a-template-on-Tiddlyhost).
 
 ### How should the "TiddlySpot Saver" be configured for Tiddlyhost and for Tiddlyspot
 
