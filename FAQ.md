@@ -161,7 +161,7 @@ In future you may be able to donate via other methods, or pay for a Tiddlyhost s
 * Review the [issue list](/simonbaird/tiddlyhost/issues) and contribute to discussions there.
 * Follow the [Tiddlyspot Blog](https://tiddlyspot.blogspot.com/).
 * Follow [Tiddlyhost on Twitter](https://twitter.com/tiddlyhost).
-* Join the [TiddlyWiki 5 Discourse](https://talk.tiddlywiki.org/) or the [TiddlyWiki Google Group/Mailing List](https://groups.google.com/g/tiddlywiki) and participate in Tiddlyhost related discussions there.
+* Join the [TiddlyWiki 5 Discourse](https://talk.tiddlywiki.org/) or the [TiddlyWiki Google Group/Mailing List](https://groups.google.com/g/tiddlywiki) and participate in [Tiddlyhost related discussions](https://talk.tiddlywiki.org/tag/tiddlyhost) there.
 * Tell your friends about Tiddlyhost.
 * [Email me](mailto:simon.baird@gmail.com) some feedback.
 
