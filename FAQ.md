@@ -5,7 +5,7 @@ It's a web site, at [tiddlyhost.com](https://tiddlyhost.com/), where you can eas
 </details>
 <details open><summary><h4>Why?</h4></summary>
 
-There are many ways to set up TiddlyWiki so you can conveniently save, but in general the methods are complicated, and require installing additional software, which is sometimes buggy, unsupported, and not well documented. This leads to a bad user experience which can turn people away from TiddlyWiki. Also, because there are so many options it's hard for new potential TiddlyWiki users to know where to start. Tiddlyhost aims to be a solution for these problems by providing a simple, reliable, easy to understand way to get started with TiddlyWiki.
+There are many ways to set up TiddlyWiki so you can conveniently save, but in general the methods are inconvenient, complicated, or require installing additional software, which is sometimes buggy, unsupported, and not well documented. This leads to a bad user experience which can turn people away from TiddlyWiki. Also, because there are so many options, it's hard for potential new TiddlyWiki users to know where to start. Tiddlyhost aims to be a solution for these problems by providing a simple, reliable, easy to understand way to get started with TiddlyWiki.
 
 </details>
 <details><summary><h4>What about experienced hackers though?</h4></summary>
