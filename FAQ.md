@@ -1,9 +1,9 @@
-<details><summary><h4>What is Tiddlyhost?</h4></summary>
+<details open><summary><h4>What is Tiddlyhost?</h4></summary>
 
 It's a web site, at [tiddlyhost.com](https://tiddlyhost.com/), where you can easily create public or private TiddlyWikis with a working save button, and also it's a name for the application that runs on that web site, and its source code.
 </details>
 
-<details><summary><h4>Why?</h4></summary>
+<details open><summary><h4>Why?</h4></summary>
 
 There are many ways to set up TiddlyWiki so you can conveniently save, but in general the methods are complicated, and require installing additional software, which is sometimes buggy, unsupported, and not well documented. This leads to a bad user experience which can turn people away from TiddlyWiki. Also, because there are so many options it's hard for new potential TiddlyWiki users to know where to start. Tiddlyhost aims to be a solution for these problems by providing a simple, reliable, easy to understand way to get started with TiddlyWiki.
 
