@@ -4,8 +4,8 @@ If you are someone who does maintain an "edition" of TiddlyWiki that you'd like 
 
 Here's how to do it:
 
-* Create the site in Tiddlyhost and set it up with the configuration, customization, plugins your edition uses, and save it
-* Go to the sites's setting page
+* Create the site in Tiddlyhost and set it up with the configuration, customization, and plugins that your edition uses, then save it
+* Go to the site's settings page
 * Change the access to "Hub listed"
 * Write a description to help Tiddlyhost users know what your template does and why they might want to try it
 * Click "Show advanced settings" and check the "Make this site available as a template..." option
