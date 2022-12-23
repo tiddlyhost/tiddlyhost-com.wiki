@@ -141,6 +141,11 @@ It works now also.
 You can. See [here](https://github.com/simonbaird/tiddlyhost/blob/main/examples/thost-downloader) for an example.
 
 </details>
+<details><summary><h4>Can I write a script to update my site?</h4></summary>
+
+You can. See more details at [Saving to a Tiddlyhost site with a command line script](Saving-to-a-Tiddlyhost-site-with-a-command-line-script).
+
+</details>
 <details><summary><h4>Is there a way to access my tiddler data directly?</h4></summary>
 
 See [Accessing Tiddlyhost data as JSON](Accessing-Tiddlyhost-data-as-JSON).
