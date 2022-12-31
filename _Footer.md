@@ -1,1 +1,1 @@
-[Home](https://github.com/simonbaird/tiddlyhost/wiki/) | [FAQ](FAQ)
+[Home](https://github.com/simonbaird/tiddlyhost/wiki/) | [FAQ](FAQ) | [Journal](Journal)
