@@ -1,3 +1,24 @@
+---
+## Dec 30, 2022
+
+### What's new
+
+2022 is ending on a high note I think. There's a lot of cool new stuff, including:
+
+- __Cloning and hub listed templates__. I mentioned the new cloning support on the [forum](https://talk.tiddlywiki.org/t/new-on-tiddlyhost-put-saving-and-cloning/5158) and several people immediately asked about cloning other people's site, which lead to the creation of the ["Templates"](https://tiddlyhost.com/hub?t=1) page where you can do literally that. See [here for details](https://github.com/simonbaird/tiddlyhost/wiki/Sharing-your-customized-TiddlyWiki-%22edition%22-as-a-template) on how to create and share templates like this for others to clone.
+- __External core javascript support__. Thanks to suggestions and technical help by several community members, (see [here for details](https://github.com/simonbaird/tiddlyhost/issues/171)) Tiddlyhost now supports "external core" TiddlyWiki which means the total file size for loading and saving can be a lot smaller due to the "core" TiddlyWiki plugin not being included in the main file. See [here](https://external-core-test.tiddlyhost.com/) for a demo and further explanations, or just [try it yourself](https://tiddlyhost.com/sites/new) by creating a site with the "external core" version of TiddlyWiki.
+- __Deleting and redirecting Tiddlyspot sites__. It's been a long time coming, but you can now delete your claimed Tiddlyspot sites, or have them redirect all traffic to an existing Tiddlyhost site.
+
+Support for viewing save history and viewing and restoring previous versions is also done and working nicely, but I won't talk about it in detail yet since it's likely to be one of first features that won't be available for free.
+
+### Stats
+
+
+* Roughly 6,000 users, 8,000 Tiddlyhost sites and 11,000 active Tiddlyspot sites.
+* Around 320 WAUs, and around 800 MAUs.
+* [115 open issues](https://github.com/simonbaird/tiddlyhost/issues) and [162 closed](https://github.com/simonbaird/tiddlyhost/issues?q=is%3Aissue+is%3Aclosed).
+
+---
 ## Nov 08, 2022
 
 ### What's new
