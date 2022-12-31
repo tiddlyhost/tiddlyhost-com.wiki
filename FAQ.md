@@ -10,7 +10,7 @@ There are many ways to set up TiddlyWiki so you can conveniently save, but in ge
 </details>
 <details><summary><h4>What about experienced hackers though?</h4></summary>
 
-Even if you do have the know-how and patience to get one of the many other TiddlyWiki save methods working, you might still find some value in a simple, reliable hosting service that lets you access and save your TiddlyWikis across multiple devices via the internet, and also lets you share your creations via the [Tiddlyhost Hub](https://tiddlyhost.com/hub).
+Even if you do have the know-how and patience to get one of the many TiddlyWiki save methods working, you might still find some use for a simple, reliable, hosting service to create, access, and save your TiddlyWikis across multiple devices, and to share your creations via the [Explore Page](https://tiddlyhost.com/hub).
 
 </details>
 <details><summary><h4>What is TiddlyWiki?</h4></summary>
@@ -94,7 +94,7 @@ For now, yes.
 </details>
 <details><summary><h4>Will it always be free?</h4></summary>
 
-Hosting Tiddlyhost costs money. Maintaining and supporting Tiddlyhost takes time and effort. For that reason I'd like to make Tiddlyhost a "freemium" service, with a free option, but also with some paid options. How that works is yet to be determined.
+Hosting Tiddlyhost costs money. Maintaining and supporting Tiddlyhost takes time and effort. For that reason I'd like to make Tiddlyhost a "freemium" service, with a free option, but also with some paid options. I'm working on this currently, so expect more details and a launch of some sort in 2023.
 
 </details>
 <details><summary><h4>Can I create my own version of Tiddlyhost?</h4></summary>
@@ -128,7 +128,8 @@ Tiddlyhost users can "claim" a Tiddlyspot site if they know the password. Once y
 * Change the password
 * List it in the Tiddlyspot Hub
 * Add tags and a description
-* (In future) Delete it
+* Delete it
+* Redirect its traffic to one of your Tiddlyhost sites
 
 </details>
 <details><summary><h4>What about the jsMath plugin for Tiddlyspot sites running TiddlyWiki Classic?</h4></summary>
