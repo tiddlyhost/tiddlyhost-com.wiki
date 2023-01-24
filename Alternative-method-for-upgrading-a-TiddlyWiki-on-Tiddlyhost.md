@@ -2,7 +2,7 @@
 
 The official method for upgrading is [described here](https://github.com/simonbaird/tiddlyhost/wiki/Upgrading-your-site-to-the-latest-version-of-TiddlyWiki). It will upgrade an "external core" TiddlyWiki, but it does convert it to a regular internal core TiddlyWiki in the process. Here's an alternative way to upgrade that avoids that conversion.
 
-_Note there is a way to [convert internal core TiddlyWikis to external core](Converting-an-internal-core-TiddlyWiki-to-external-core), so you could instead upgrade using the normal method and then convert back to external core._
+_Note there is a way to [convert internal core TiddlyWikis to external core](Converting-an-internal-core-TiddlyWiki-to-external-core), so you could instead upgrade using the normal method and then convert back to [external core](About-external-core-and-internal-core-TiddlyWiki)._
 
 ### Procedure
 
