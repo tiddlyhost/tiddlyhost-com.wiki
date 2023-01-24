@@ -4,7 +4,7 @@ This can be used after [upgrading your TiddlyWiki](Upgrading-your-site-to-the-la
 
 Beware, this process is unforgiving of mistakes, so be careful, and remember to make a backup of your site before you begin.
 
-Note also that the TiddlyWiki version you're upgrading to must be supported on Tiddlyhost, and it must not be a "prerelease" version.
+Note also that the TiddlyWiki version you're upgrading to must be supported on Tiddlyhost, must not be a "prerelease" version, and it needs to be TiddlyWiki 5.2.0 or higher.
 
 ### Procedure
 
