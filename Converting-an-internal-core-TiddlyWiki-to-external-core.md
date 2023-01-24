@@ -21,4 +21,6 @@ $:/core/save/offline-external-js
 
 ### Confirmation
 
-You can confirm your site is really now "external core" by doing a "view source" in your browser, and scrolling the the bottom and looking for the script command that loads the core plugin. You can also reload your Tiddlyhost sites list and check the "kind" and the "size", which should be smaller than it was previously.
+You can confirm your site is really now "external core" by doing a "view source" in your browser, and scrolling the the bottom and looking for the script command that loads the core plugin.
+
+You can also reload your Tiddlyhost sites list and check the "kind" and the "size", which should be smaller than it was previously.
