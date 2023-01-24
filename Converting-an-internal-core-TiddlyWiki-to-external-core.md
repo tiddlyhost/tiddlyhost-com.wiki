@@ -1,13 +1,24 @@
-This process is unforgiving of mistakes, so be careful, and remember to make a backup of your site before you begin in case something goes wrong.
+This can be used after [upgrading your TiddlyWiki](Upgrading-your-site-to-the-latest-version-of-TiddlyWiki), since the upgrade process will produce an internal core TiddlyWiki file even if you start out with an external core.
 
-Note that this requires that your site's TiddlyWiki version is supported on Tiddlyhost, and it's not a "prerelease" TiddlyWiki version.
+### Before you begin
 
-1. Find the shadow tiddler called `$:/config/SaveWikiButton/Template`. You can get to it via the "More" tab. Click "Shadows", scroll down until you find it, then click to open.
+Beware, this process is unforgiving of mistakes, so be careful, and remember to make a backup of your site before you begin.
 
-2. Update that shadow tiddler and carefully replace its contents with the following:
+Note also that the TiddlyWiki version you're upgrading to must be supported on Tiddlyhost, and it must not be a "prerelease" version.
+
+### Procedure
+
+1. View your site on Tiddlyhost, then find the shadow tiddler called `$:/config/SaveWikiButton/Template`. You can get to it via the "More" tab. Click "Shadows", scroll down until you find it, then click the title to open.
+
+2. Update that shadow tiddler and carefully replace its content with the following:
 
 ```
 $:/core/save/offline-external-js
 ```
 
-3. Once the shadow tiddler is updated, save the TiddlyWiki and then reload it. Your site should now be converted to an external core TiddlyWiki. You can confirm it by doing a "view source", or by reloading your Tiddlyhost sites list and checking its "kind" and its "size", (which should be much smaller than it was previously).
+3. Once the shadow tiddler is updated, save the TiddlyWiki and then reload it. Your site should now be converted to an external core TiddlyWiki.
+
+
+### Confirmation
+
+You can confirm your site is really now "external core" by doing a "view source" in your browser, and scrolling the the bottom and looking for the script command that loads the core plugin. You can also reload your Tiddlyhost sites list and check the "kind" and the "size", which should be smaller than it was previously.
