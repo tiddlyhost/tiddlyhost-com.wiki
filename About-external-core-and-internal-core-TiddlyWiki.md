@@ -4,7 +4,7 @@ A large part of TiddlyWiki's functionality is written in javascript as packaged 
 
 ### External core support in TiddlyWiki
 
-Newer versions of TiddlyWiki support loading that core plugin externally as a separate javascript file. The advantage of this is that the TiddlyWiki file itself becomes much smaller, and because browsers can be instructed to cache the core javascript file, it generally doesn't need to be downloaded every time. Also, for Tiddlyhost in particulary, it means loading and saving is much faster.
+Newer versions of TiddlyWiki support loading that core plugin externally as a separate javascript file. The advantage of this is that the TiddlyWiki file itself becomes much smaller, and because browsers can be instructed to cache the core javascript file, it generally doesn't need to be downloaded every time. Also, for Tiddlyhost in particular, it means loading and saving is much faster.
 
 The disadvantage is that the core javascript file must be always available, so to use your TiddlyWiki offline you need to either rely on internet access to fetch the file, or you need to download a copy of the core javascript file and keep it locally with your TiddlyWiki file. There are also some other inconveniences related to upgrading, see more details [here](Upgrading-your-site-to-the-latest-version-of-TiddlyWiki).
 
