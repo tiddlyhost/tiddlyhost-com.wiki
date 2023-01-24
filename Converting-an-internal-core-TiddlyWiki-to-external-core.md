@@ -8,7 +8,7 @@ Note also that the TiddlyWiki version you're upgrading to must be supported on T
 
 ### Procedure
 
-1. View your site on Tiddlyhost, then find the shadow tiddler called `$:/config/SaveWikiButton/Template`. You can get to it via the "More" tab. Click "Shadows", scroll down until you find it, then click the title to open.
+1. View your site on Tiddlyhost, then find the shadow tiddler called `$:/config/SaveWikiButton/Template`. You can get to it via the "More" tab. Click "Shadows", scroll down until you find it, then click to open the tiddler.
 
 2. Update that shadow tiddler and carefully replace its content with the following:
 
