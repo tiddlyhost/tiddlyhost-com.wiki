@@ -137,6 +137,11 @@ Tiddlyhost users can "claim" a Tiddlyspot site if they know the password. Once y
 It works now also.
 
 </details>
+<details><summary><h4>What does "external core" and can I use external core TiddlyWiki?</h4></summary>
+
+See [here](About-external-core-and-internal-core-TiddlyWiki) for details.
+
+</details>
 <details><summary><h4>Can I write a script to regularly backup my site?</h4></summary>
 
 You can. See [here](https://github.com/simonbaird/tiddlyhost/blob/main/examples/thost-downloader) for an example.
