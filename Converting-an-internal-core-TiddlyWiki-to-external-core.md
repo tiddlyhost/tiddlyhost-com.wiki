@@ -1,4 +1,4 @@
-This can be used after [upgrading your TiddlyWiki](Upgrading-your-site-to-the-latest-version-of-TiddlyWiki), since the upgrade process will produce an internal core TiddlyWiki file even if you start out with an external core.
+This can be used after [upgrading your TiddlyWiki](Upgrading-your-site-to-the-latest-version-of-TiddlyWiki), since the upgrade process will produce an internal core TiddlyWiki file even if you start out with an [external core](About-external-core-and-internal-core-TiddlyWiki).
 
 ### Before you begin
 
