@@ -1,6 +1,8 @@
+### About
+
 It's possible to save to a Tiddlyhost site from a script using curl commands. [thost-uploader](https://github.com/simonbaird/tiddlyhost/blob/main/examples/thost-uploader) is a bash script that shows how to do it.
 
-A quick start guide:
+### Quickstart guide
 
 ```
 # Download the script and make it executable
@@ -12,10 +14,8 @@ chmod 755 ./thost-uploader
 
 # Or...
 ./thost-uploader mysite mytiddlywikifile.html youremail@example.com $(cat filewithpassword)
-
 ```
-
-Notes:
+### Notes
 
 * It's generally not a good idea to type your password directly on the command line. See the comments in the script for a suggestion on how avoid doing that.
 * This should work on Mac or Linux. It might work on Windows if you're able to run bash and curl.
