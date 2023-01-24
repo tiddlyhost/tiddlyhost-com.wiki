@@ -8,7 +8,7 @@ The official method for upgrading is [described here](https://github.com/simonba
 
 4. Back in the Tiddlyhost sites list, click "Download" in the actions menu of the brand new site.
 
-5. Now click "Upload" from the actions menu of the original site, and then select the file you downloaded in step 4. Confirm the upload, then visit the upgraded site and confirm it looks correct.
+5. Now click "Upload" from the actions menu of the original site, and then select the file you downloaded in step 4. Confirm the upload, then visit the upgraded site and make sure it looks correct.
 
 6. Delete the throwaway site created in step 2 since you don't need it any more.
 
