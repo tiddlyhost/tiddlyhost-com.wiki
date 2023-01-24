@@ -9,4 +9,5 @@ Welcome to the Tiddlyhost wiki!
     * [About the two different save methods](About-the-two-different-save-methods)
     * [Sharing your customized TiddlyWiki "edition" as a template on Tiddlyhost](Sharing-your-customized-TiddlyWiki-"edition"-as-a-template)
     * [Saving to a Tiddlyhost site with a command line script](Saving-to-a-Tiddlyhost-site-with-a-command-line-script)
+    * [Alternative method for upgrading a TiddlyWiki on Tiddlyhost](Alternative-method-for-upgrading-a-TiddlyWiki-on-Tiddlyhost)
 * [Journal](Journal) - Sporadically updated notes on development progress
