@@ -7,6 +7,8 @@ There's no built-in "upgrade site" functionality in Tiddlyhost, so you need to d
 
 The following instructions will walk you through that process in more detail.
 
+_Note: This upgrade method is likely to convert your "external core" TiddlyWiki to a regular internal core TiddlyWiki. See [this alternative upgrade method](Alternative-method-for-upgrading-a-TiddlyWiki-on-Tiddlyhost) for a way to avoid that._
+
 ## Detailed step-by-step instructions
 
 ### 1. Download your site
