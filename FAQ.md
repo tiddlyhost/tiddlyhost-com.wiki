@@ -62,7 +62,7 @@ If you have spam filtering problems you really can't avoid, [email me](mailto:si
 </details>
 <details><summary><h4>Why can't I permanently set the autosave option?</h4></summary>
 
-See the [explanation here](/simonbaird/tiddlyhost/issues/133).
+"Self-contained", internal core TiddlyWikis do not allow autosave to be set permanently, however "external core" TiddlyWikis do allow it.  See the [explanation here](/simonbaird/tiddlyhost/issues/133) and [this forum post](https://talk.tiddlywiki.org/t/tiddlyhost-and-autosave/8010).
 
 </details>
 <details><summary><h4>Can I share my prefered TiddlyWiki setup as a template for other users?</h4></summary>
