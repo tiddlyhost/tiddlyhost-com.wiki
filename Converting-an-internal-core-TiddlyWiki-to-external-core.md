@@ -2,9 +2,9 @@ This can be used after [upgrading your TiddlyWiki](Upgrading-your-site-to-the-la
 
 ### Before you begin
 
-Beware, this process is unforgiving of mistakes, so be careful, and remember to make a backup of your site before you begin.
+Beware, this process is unforgiving of mistakes, so be careful. Consider making a backup of your site before you begin in case something goes wrong.
 
-Note also that the TiddlyWiki version you're upgrading to must be supported on Tiddlyhost, must not be a "prerelease" version, and it needs to be TiddlyWiki 5.2.0 or higher.
+Note also that the version of the TiddlyWiki you are converting must be supported on Tiddlyhost, must not be a "prerelease" version, and must be at 5.2.0 or higher.
 
 ### Procedure
 
@@ -27,4 +27,4 @@ You can also reload your Tiddlyhost sites list and check the "kind" and the "siz
 
 ### Converting back to internal core
 
-This process can be reversed by deleting the `$:/config/SaveWikiButton/Template` tiddler and hitting save again.
+This process can be reversed by deleting the `$:/config/SaveWikiButton/Template` tiddler and clicking the save button once again.
