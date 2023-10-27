@@ -96,6 +96,8 @@ For now, yes.
 
 Hosting Tiddlyhost costs money. Maintaining and supporting Tiddlyhost takes time and effort. For that reason I'd like to make Tiddlyhost a "freemium" service, with a free option, but also with some paid options. I'm working on this currently, so expect more details and a launch of some sort in 2023.
 
+Update: There is now a subscription option for Tiddlyhost, see [this announcement](https://tiddlyspot.blogspot.com/2023/04/launching-tiddlyhost-standard-plan.html) and the [pricing details](https://tiddlyhost.com/pricing).
+
 </details>
 <details><summary><h4>Can I create my own version of Tiddlyhost?</h4></summary>
 
@@ -161,7 +163,7 @@ See [Accessing Tiddlyhost data as JSON](Accessing-Tiddlyhost-data-as-JSON).
 
 You can donate via Paypal, Github Sponsors or Buy Me a Coffee. See the details [here](https://tiddlyhost.com/donate).
 
-In future you may be able to donate via other methods, or pay for a Tiddlyhost subscription.
+You can also support Tiddlyhost by paying for a Tiddlyhost [subscription](https://tiddlyhost.com/pricing), which will also unlock some functionality not available in the free version of Tiddlyhost.
 
 </details>
 <details><summary><h4>Are there any other ways to help or show support?</h4></summary>
