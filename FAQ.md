@@ -128,7 +128,7 @@ Tiddlyhost users can "claim" a Tiddlyspot site if they know the password. Once y
 * See it in your site list
 * Set it to public or private
 * Change the password
-* List it in the Tiddlyspot Hub
+* List it on the Tiddlyhost Explore page
 * Add tags and a description
 * Delete it
 * Redirect its traffic to one of your Tiddlyhost sites
